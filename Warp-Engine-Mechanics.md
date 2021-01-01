@@ -1,3 +1,4 @@
+![](WarpEngines1.png)
 Three components comprise the warp propulsion system: The **gravimetric displacement generator** (a.k.a. gravitic generator), the **warp coil**, and the **warp engine**. They don’t need to be combined into a single part, letting you mix and match as desired. The only fixed resource is WarpCapacity, which is used by the warp engine to go faster than light, and it's not a resource in the sense of Liquid Fuel and Oxidizer. The resources to produce WarpCapacity can be anything desired; for Blueshift parts though, they involve FusionPellets, ElectricCharge, Graviolium, and GravityWaves.
 
 **Gravimetric Generators (_[WBIModuleGeneratorFX](WBIModuleGeneratorFX)_):** produce GravityWaves by consuming Graviolium per second and store at least one second of GravityWaves. GravityWaves are discharged when the generator is off. For Blueshift parts, 0.00004 units of Graviolium produces 1 unit of GravityWaves.
