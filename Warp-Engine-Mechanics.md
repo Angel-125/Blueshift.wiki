@@ -6,3 +6,14 @@ Three components comprise the warp propulsion system: The **gravimetric displace
 **Warp Coils (_[WBIWarpCoil](WBIWarpCoil)_):** supply WarpCapacity, and optionally specifies the resources required to produce that WarpCapacity. There is no converter involved, just a part module that tells you how much WarpCapacity it has and what resources it needs for one second of operation. No credit for partial answers. If you can’t fully supply the required resources, you aren’t going to warp. Like warp engines, warp coils are rated for the maximum amount of mass that they can move efficiently. In general, the smaller the mass that a coil is rated for, the more it will take to attain the same efficiency as a larger coil. In Blueshift, 20 GravityWaves are required to produce 1 WarpCapacity for a 100-tonne ship. Smaller coils don't need as many GravityWaves to produce the same WarpCapacity; a coil rated for 25 tonnes only needs 5 GravityWaves to produce 1 WarpCapaciy.
 
 **Warp Engines (_[WBIWarpEngine](WBIWarpEngine)_):** propel a ship faster than light (light speed is defined as 299,792,458 m/sec). The engine itself only needs WarpCapacity, but the resources needed to generate WarpCapacity can vary. You can have multiple engines running at the same time but each engine must meet its minimum requirements.
+## Design Rules
+* Warp engines/cores and warp coils are rated for tonnage efficiency ("displacement impulse"). Underpowered warp engines, cores and coils incur a speed penalty, while overpowered engines, cores and coils give a speed bonus.
+* In general, you need 4 warp coils to match the performance of a single warp coil in the next size class. So 4 Mk2 or 4 Size 1 warp coils equal the performance of a single Size 1 warp coil. The same can be said for warp engines and warp cores. 
+* Ring-shaped warp coils are considered to be more efficient than coils of other shapes and sizes.
+## Blueshift Specific Rules
+* The Size 3 warp engine is the baseline standard. It is rated for 100 tonnes. Size 2/Mk2 cores are rated for 25 tonnes. A theoretical Size 1 warp engine/core would be rated for 12.5 tonnes.
+* Warp coils punch above their weight; Size 2 coils are rated for 100 tonnes, and the Mk2 and Size 1 coils are rated for 25 tonnes. A theoretical Size 0 warp coil would rate at 12.5 tonnes.
+* It takes 10 non-ringed coils to match the performance of a single warp ring.
+* Warp cores, which lack the warp rings that engines do, cost 25% less than warp engines.
+* Due to their versatility, the purchase price of a non-ring coil is: warp engine cost * 0.15, and the research price is 10x the purchase price. By contrast, the research price of a warp engine or ring-shaped warp coil is 5x the purchase price.
+* The Mk2 Warp Ring is equal to 12 Mk2/Size 1 warp coils.
