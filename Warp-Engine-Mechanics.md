@@ -8,7 +8,8 @@ Three components comprise the warp propulsion system: The **gravimetric displace
 **Warp Engines (_[WBIWarpEngine](WBIWarpEngine)_):** propel a ship faster than light (light speed is defined as 299,792,458 m/sec). The engine itself only needs WarpCapacity, but the resources needed to generate WarpCapacity can vary. You can have multiple engines running at the same time but each engine must meet its minimum requirements.
 ## Design Rules
 * Warp engines/cores and warp coils are rated for tonnage efficiency ("displacement impulse"). Underpowered warp engines, cores and coils incur a speed penalty, while overpowered engines, cores and coils give a speed bonus.
-* In general, you need 4 warp coils to match the performance of a single warp coil in the next size class. So 4 Mk2 or 4 Size 1 warp coils equal the performance of a single Size 2 warp coil. The same can be said for warp engines and warp cores. 
+* In general, for any given size class, the next size class down only has 25% of the performance of the current size class. Thus, a Size 2 warp engine, warp core, or warp coil only has 25% of the capability of a Size 3 warp engine, warp core, or warp coil. So, 4 Mk2 or 4 Size 1 warp coils equal the performance of a single Size 2 warp coil.
+* If you want lower-size category parts to have performance closer to the next size category up, simply increase the unlock and purchase cost by the desired performance increase. For instance, the Blueshift S-2 Warp Core should be rated for 25 tonnes, but it designed for 75 tonnes. It is now 75% of the capacity instead of the normal 25%, so its cost is 50% more.
 * Ring-shaped warp coils are considered to be more efficient than coils of other shapes and sizes.
 ## Blueshift Specific Rules
 * The Size 3 warp engine is the baseline standard. It is rated for 100 tonnes. Size 2/Mk2 cores are rated for 25 tonnes. A theoretical Size 1 warp engine/core would be rated for 12.5 tonnes.
