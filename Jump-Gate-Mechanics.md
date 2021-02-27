@@ -1,1 +1,3 @@
+![](SpaceAnomalies2.png)
+![](JumpGate2.png)
 Jump gates offer a mode of FTL travel that revolves around finding and/or building a network of gates to travel through. The concept is simple: approach a gate, select the desired destination, wait for the gate to finish activation, and then move through the portal. In reality, there are nuances. Gates belong to a network, which restricts which destinations you can select. Gates can have limited range, which further restricts the destination list. And gates can require a resource toll to be paid before they grant access. All of these nuances are optional; a gate could forego a resource toll, have unlimited range, and even belong to any network.
