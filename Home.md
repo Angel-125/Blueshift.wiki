@@ -1,1 +1,1 @@
-Welcome to the Blueshift wiki!
+![](splashPage.png)
