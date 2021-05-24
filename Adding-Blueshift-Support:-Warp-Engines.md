@@ -18,7 +18,7 @@ This node adds an invisible model (actually just two transforms) to the new part
 		name = WBIWarpEngine
 
 		// Short description of the module as displayed in the editor.
-		moduleDescription = Enables fater than light travel.
+		moduleDescription = Enables faster than light travel.
 
 		EngineType = Generic
 		exhaustDamage = False
