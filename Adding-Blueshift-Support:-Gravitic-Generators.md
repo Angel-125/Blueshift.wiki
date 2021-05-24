@@ -31,7 +31,7 @@ In the part's config file, add the following:
 		// Generators can control effects too. You will need an EFFECTS node in the part config.
 //		startEffect = effectStart
 //		stopEffect = effectStop
-		runningEffect = running
+//		runningEffect = running
 
 		// In hours, the mean time between failures. Assumes that parts require maintenance.
 		mtbf = 150
