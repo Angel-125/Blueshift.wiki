@@ -1,7 +1,16 @@
-Blueshift comes with a variety of Restock-quality parts, but what if you want to add Blueshift support to other parts? Here's how to turn a part into a warp core:
+Blueshift comes with a variety of Restock-quality parts, but what if you want to add Blueshift support to other parts? Here's how to turn a part into a warp core capable of moving your craft faster than light:
 
-# Adding Warp Engine Support
-1. In the part's config file, add the following WBIWarpEngine node:
+Warp cores are responsible for producing the warp field effects. Here's how to add Waterfall support to the new warp core:
+1. In the part's config file, add the following MODEL node:
+
+```
+	MODEL
+	{
+		model = WildBlueIndustries/Blueshift/Parts/Engine/genericWarpEngine
+	}
+```
+This node adds an invisible model (actually just two transforms) to the new part to handle Waterfall warp effects.
+2. In the part's config file, add the following WBIWarpEngine node:
 
 ```
 	MODULE
@@ -142,8 +151,30 @@ Blueshift comes with a variety of Restock-quality parts, but what if you want to
 		textureModuleID = WarpCore
 	}
 ```
+3. In the part's config file, add the following Waterfall part module node:
 
-2. In the part's config file, add the following RESOURCE nodes:
+```
+	MODULE:NEEDS[Waterfall]
+	{
+		name = ModuleWaterfallFX
+		engineID = warpEngine
+		CONTROLLER
+		{
+			name = warpEffectController
+			linkedTo = custom
+		}
+		TEMPLATE
+		{
+			// This is the name of the template to use
+			templateName = ftlWarpField
+		}
+		TEMPLATE
+		{
+			templateName = ftlWarpBowShock
+		}
+	}
+```
+4. In the part's config file, add the following RESOURCE nodes:
 
 ```
 	RESOURCE
@@ -167,7 +198,7 @@ Blueshift comes with a variety of Restock-quality parts, but what if you want to
 	}
 ```
 
-3. In the part's config file, add the following EFFECTS node:
+5. In the part's config file, add the following EFFECTS node:
 
 ```
 	EFFECTS
@@ -242,39 +273,5 @@ Blueshift comes with a variety of Restock-quality parts, but what if you want to
 				loop = false
 			}
 		}	
-	}
-```
-# Adding Waterfall Support
-Warp cores are responsible for producing the warp field effects. Here's how to add Waterfall support to the new warp core:
-1. In the part's config file, add the following MODEL node:
-
-```
-	MODEL
-	{
-		model = WildBlueIndustries/Blueshift/Parts/Engine/genericWarpEngine
-	}
-```
-This node adds an invisible model (actually just two transforms) to the new part to handle Waterfall warp effects.
-2. In the part's config file, add the following Waterfall part module node:
-
-```
-	MODULE:NEEDS[Waterfall]
-	{
-		name = ModuleWaterfallFX
-		engineID = warpEngine
-		CONTROLLER
-		{
-			name = warpEffectController
-			linkedTo = custom
-		}
-		TEMPLATE
-		{
-			// This is the name of the template to use
-			templateName = ftlWarpField
-		}
-		TEMPLATE
-		{
-			templateName = ftlWarpBowShock
-		}
 	}
 ```
