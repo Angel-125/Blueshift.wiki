@@ -10,7 +10,7 @@ Blueshift comes with a variety of Restock-quality parts, but what if you want to
 		name = WBIWarpCoil
 //		debugMode = true
 
-		// Warp coils can control a running effect too.
+		// Warp coils can control a running effect too. This requires the part to have an EFFECT node.
 //		runningEffect =
 
 		// How much warp capacity can the coil produce?
