@@ -98,6 +98,7 @@ In the part's config file, add the following:
 		}
 	}
 
+	// These values should be set to whatever you like.
 	RESOURCE
 	{
 		name = FusionPellets
@@ -111,7 +112,7 @@ In the part's config file, add the following:
 		amount = 0
 		maxAmount = 32
 	}
-
+	// Recommended value: 10X the GravityWave output per second.
 	RESOURCE
 	{
 		name = GravityWaves
