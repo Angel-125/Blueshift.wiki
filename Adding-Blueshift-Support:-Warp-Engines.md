@@ -13,9 +13,11 @@ This node adds an invisible model (actually just two transforms) to the new part
 2. In the part's config file, add the following WBIWarpEngine node:
 
 ```
+	// Warp engines provide faster than light travel but require resources to do so.
 	MODULE
 	{
 		name = WBIWarpEngine
+//		debugEnabled = true
 
 		// Short description of the module as displayed in the editor.
 		moduleDescription = Enables faster than light travel.
@@ -31,7 +33,7 @@ This node adds an invisible model (actually just two transforms) to the new part
 		bowShockTransformName = bowShock
 
 		// We need a non-significant value so that KSP won't flip out when the flight scene is loaded.
-		maxThrust = 0.00001
+		maxThrust = 0.000001
 
 		// Warp engines need a small amount of electric charge to operate.
 		PROPELLANT
@@ -50,15 +52,15 @@ This node adds an invisible model (actually just two transforms) to the new part
 		warpIgnitionThreshold = 0.25
 
 		// In hours, the mean time between failures. Assumes that parts require maintenance.
-		mtbf = 300
+		mtbf = 100
 
 		// The minimum level of skill required to repair the part.
 		// You can also change repairSkill, which defaults to "RepairSkill" (Engineers have this).
 		// You can also change the repairKitName, which defaults to "evaRepairKit" (the stock EVA Repair Kit).
-		minimumSkillLevel = 3
+		minimumSkillLevel = 1
 
 		// When parts require maintenance, how many repair kits are required to repair the part.
-		repairKitsRequired = 4
+		repairKitsRequired = 1
 
 		// While in orbit around a planet or moon, limit top speed by this multiplier so that we don't blow past the celestial body.
 		// Think of this as a speed limit while in the harbor.
@@ -85,21 +87,21 @@ This node adds an invisible model (actually just two transforms) to the new part
 		{
 			key = 1 0
 			key = 10 1
-			key = 30 3
-			key = 50 4
-			key = 80 6
-			key = 130 8
-			key = 210 12
-			key = 340 17
-			key = 550 25
-			key = 890 37
-			key = 1440 54
-			key = 2330 79
-			key = 3770 116
-			key = 6100 170
-			key = 9870 249
-			key = 15970 366
-			key = 28540 537
+			key = 30 2
+			key = 50 3
+			key = 80 4
+			key = 130 5
+			key = 210 6
+			key = 340 7
+			key = 550 10
+			key = 890 12
+			key = 1440 16
+			key = 2330 21
+			key = 3770 27
+			key = 6100 35
+			key = 9870 45
+			key = 15970 58
+			key = 28540 76
 		}
 
 		// Name of the waterfall effect controller
@@ -126,13 +128,8 @@ This node adds an invisible model (actually just two transforms) to the new part
 			key = 1 100
 		}
 
-		// Engines can drive WBIModuleGeneratorFX that produce resources needed for warp travel if their moduleID matches this value.
+		// Engines can drive WBIModuleGeneratorFX that produce resources needed for warp travel.
 		warpPowerGeneratorID = warpPower
-
-		// Multiplies resource consumption and production rates by this multiplier when in interstellar space.
-		// Generators identified by warpPowerGeneratorID will be affected by this multiplier.
-		// Default multiplier is 10, but the S3 engine has big coils and a particle accelerator, so it is more efficient.
-		interstellarPowerMultiplier = 5
 
 		// Effects
 		flameoutEffectName = flameout
@@ -146,9 +143,6 @@ This node adds an invisible model (actually just two transforms) to the new part
 
 		// Also used as warp effects spool time.
 		engineSpoolTime = 0.05
-
-		// Engines can drive animated textures
-		textureModuleID = WarpCore
 	}
 ```
 3. In the part's config file, add the following Waterfall part module node:
