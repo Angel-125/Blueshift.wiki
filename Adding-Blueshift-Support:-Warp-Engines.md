@@ -31,7 +31,7 @@ This node adds an invisible model (actually just two transforms) to the new part
 		bowShockTransformName = bowShock
 
 		// We need a non-significant value so that KSP won't flip out when the flight scene is loaded.
-		maxThrust = 1
+		maxThrust = 0.00001
 
 		// Warp engines need a small amount of electric charge to operate.
 		PROPELLANT
