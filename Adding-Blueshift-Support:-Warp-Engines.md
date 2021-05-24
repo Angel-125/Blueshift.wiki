@@ -161,10 +161,16 @@ This node adds an invisible model (actually just two transforms) to the new part
 		{
 			// This is the name of the template to use
 			templateName = ftlWarpField
+			position = 0,0,0
+			rotation = 0, 0, 0
+			scale = 1, 1, 1
 		}
 		TEMPLATE
 		{
 			templateName = ftlWarpBowShock
+			position = 0,0,0
+			rotation = 0, 0, 0
+			scale = 1, 1, 1
 		}
 	}
 ```
