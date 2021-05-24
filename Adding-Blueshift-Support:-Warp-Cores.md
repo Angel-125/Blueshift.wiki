@@ -144,7 +144,8 @@ Blueshift comes with a variety of Restock-quality parts, but what if you want to
 ```
 
 2. In the part's config file, add the following RESOURCE nodes:
-`
+
+```
 	RESOURCE
 	{
 		name = Graviolium
@@ -164,9 +165,11 @@ Blueshift comes with a variety of Restock-quality parts, but what if you want to
 		amount = 0
 		maxAmount = 300
 	}
-`
+```
+
 3. In the part's config file, add the following EFFECTS node:
-`
+
+```
 	EFFECTS
 	{	
 		running
@@ -240,19 +243,21 @@ Blueshift comes with a variety of Restock-quality parts, but what if you want to
 			}
 		}	
 	}
-`
+```
 # Warp Core: Adding Waterfall Support
 Warp cores are responsible for producing the warp field effects. Here's how to add Waterfall support to the new warp core:
 1. In the part's config file, add the following MODEL node:
-`
+
+```
 	MODEL
 	{
 		model = WildBlueIndustries/Blueshift/Parts/Engine/genericWarpEngine
 	}
-`
+```
 This node adds an invisible model (actually just two transforms) to the new part to handle Waterfall warp effects.
 2. In the part's config file, add the following Waterfall part module node:
-`
+
+```
 	MODULE:NEEDS[Waterfall]
 	{
 		name = ModuleWaterfallFX
@@ -272,4 +277,4 @@ This node adds an invisible model (actually just two transforms) to the new part
 			templateName = ftlWarpBowShock
 		}
 	}
-`
+```
