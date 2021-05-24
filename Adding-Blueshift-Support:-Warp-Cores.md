@@ -1,8 +1,8 @@
 Blueshift comes with a variety of Restock-quality parts, but what if you want to add Blueshift support to other parts? Here's how to turn a part into a warp core:
 
 # Warp Core: Adding Warp Engine Support
-1. In the part's config file, add the following WBIWarpEngine node:
-`MODULE
+1. In the part's config file, add the following WBIWarpEngine node:`
+MODULE
 	{
 		name = WBIWarpEngine
 //		debugEnabled = true
