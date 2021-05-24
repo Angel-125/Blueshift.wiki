@@ -1,6 +1,5 @@
 Blueshift comes with a variety of Restock-quality parts, but what if you want to add Blueshift support to other parts? Here's how to turn a part into a warp core capable of moving your craft faster than light:
 
-Warp cores are responsible for producing the warp field effects. Here's how to add Waterfall support to the new warp core:
 1. In the part's config file, add the following MODEL node:
 
 ```
