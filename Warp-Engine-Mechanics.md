@@ -1,5 +1,7 @@
 ![](WarpTech1.png)
+
 ![](WarpTech2.png)
+
 Three components comprise the warp propulsion system: The **gravimetric displacement generator** (a.k.a. gravitic generator), the **warp coil**, and the **warp engine/warp core**. They don’t need to be combined into a single part, letting you mix and match as desired. 
 
 The only fixed resource is Warp Capacity, which is used by the warp engine to go faster than light, but it's not a resource in the sense of Liquid Fuel and Oxidizer. The resources to produce Warp Capacity can be anything desired; for Blueshift parts though, they involve Fusion Pellets, Electric Charge, Graviolium, and Gravity Waves.
