@@ -34,7 +34,9 @@ If the Graviolium toll can be paid, then the vessel will be transported next to 
 
 Wormhole anomalies are rare, naturally occurring gateways between distant locations that must be discovered before they can be used. Wormholes consist of two endpoints; each endpoint exists as a spherical object that orbits a celestial body, and each end must orbit a different celestial body. Each pair represents a unique gate network, meaning that only two wormhole endpoints can exist in their network.
 
-There are rumors that wormholes are **NOT** stable, with few exceptions; the location of an endpoint may randomly flit between gravity wells. In game terms, at random, a wormhole endpoint may suddenly change its orbit to a random planet, moon, or star. In theory, wormholes could be tracked using a Laser Interferometer Gravitational Observatory (LIGO).
+There are rumors that wormholes are **NOT** stable, with few exceptions; the location of an endpoint may randomly flit between gravity wells. In game terms, at random, a wormhole endpoint may suddenly change its orbit to a random planet, moon, or star. 
+
+In theory, wormholes could be tracked using a Laser Interferometer Gravitational Observatory (LIGO).
 
 Wormhole anomalies are always active and do not require resources to traverse.
 
