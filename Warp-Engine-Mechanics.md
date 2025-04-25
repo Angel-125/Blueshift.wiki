@@ -33,7 +33,7 @@ There are two key parameters that define a warp coil: **Warp Capacity** and **Di
 
 Measured in Kochranes, **Warp Capacity** is a unit of measurement that determines how well a warp engine or warp core can propel a ship. The more Kochranes a warp coil provides, the faster a ship will go, but it will cost more Gravity Waves to do so. You can increase Warp Capacity by adding more warp coils to your ship. For instance, a single S-1 Warp Coil would give a ship 1 Kochrane of Warp Capacity, while 10 S-1 Warp Coils would give a ship 10 Kochranes of Warp Capacity.
 
-Measured in metric tons, **Displacement Impulse** represents the amount of mass that a warp coil can safely move without reducing its Warp Capacity. The more warp coils a ship has, the more mass that it can displace. For instance, a single S-1 Warp Coil displaces 2.5 metric tons, while 10 S-1 Warp Coils displace 10 metric tons.
+Measured in metric tons, **Displacement Impulse** represents the amount of mass that a warp coil can safely move without reducing its Warp Capacity. The more warp coils a ship has, the more mass that it can displace. For instance, a single S-1 Warp Coil displaces 2.5 metric tons, while 10 S-1 Warp Coils displace 12.5 metric tons.
 
 Blueshift provides the following Warp Coil parts:
 
@@ -47,7 +47,7 @@ Blueshift provides the following Warp Coil parts:
 | Mk2 Warp Coil (Multi) | 1.2 - 6 | 5 - 25 | 2.5 - 12.5 | 10 - 50 |
 | Mk2 Warp Ring | 3.6 | 25 | 12 | 50 |
 | S3-2 Warp Ring | 6 | 100 | 7.5 | 150 |
-| S3-Mk3 Warp Ring | 12 | 200 | 40 | 200 |
+| S3-Mk3 Warp Ring | 24 | 200 | 40 | 200 |
 | S-3 Warp Sustainer | 8.75 | 100 | 7.5 | 150 |
 | S-3 Heavy Warp Sustainer | 11.7 | 100 | 10 | 200 |
 | S-3 Warp Engine | 14 | 100 | 10 | 200 |
@@ -66,7 +66,7 @@ Effective Warp Capacity = Total Warp Capacity * Displacement Multiplier * Power 
 
 **Displacement Multiplier:** This is the total amount of Displacement Impulse provided by all the warp coil parts on the ship, divided by the vessel's current mass. If the ship has more Displacement Impulse than the vessel's mass, then Effective Warp Capacity increases. Similarly, if the ship masses more than the total available Displacement Impulse, then Effective Warp Capacity decreases.
 
-**Power Multiplier:** This is the ratio between the total Gravity Waves produced by all the gravimetric displacement generators on the ship, and the total Gravity Waves required by all the ship's warp coils. It is further adjusted by the Supercharger setting on the warp engine/warp core. If the ship produces more Gravity Waves than required, then Effective Warp Capacity increases. Similarly, if the ship produces less Gravity Waves than required, then Effective Warp Capacity decreases.
+**Power Multiplier:** This is the total Gravity Waves produced by all the gravimetric displacement generators on the ship, divided by the total Gravity Waves required by all the ship's warp coils. It is further adjusted by the Supercharger setting on the warp engine/warp core. If the ship produces more Gravity Waves than required, then Effective Warp Capacity increases. Similarly, if the ship produces less Gravity Waves than required, then Effective Warp Capacity decreases.
 
 Once the Effective Warp Capacity has been determined, the warp engine/warp core consults its warp curve to figure out how fast it can go. This curve is specific to each warp engine. Each entry in the warp curve consists of two numbers: the Warp Capacity required, and the multiple of light speed produced. A typical warp curve looks like the following:
 
@@ -123,6 +123,6 @@ Below are some design rules to consider when making your own Warp Tech parts.
 * The Size 3 warp tech parts are the baseline standard. The S-3 warp rings are rated for 100 tonnes of Displacement Impulse and between 7.5 and 10 Kochranes of Warp Capacity. The S-3 Warp Core and S-3 Warp Engine have the best performance.
 * Ring-shaped warp coils are considered to be more efficient than coils of other shapes and sizes. One ring-shaped coil delivers the same performance of 10 individual non-ring coils but at 75% of the equivalent mass.
 * The Mk2 Warp Ring' performance is equal to 12 Mk2/Size 1 warp coils.
-* Warp coils punch above their weight; Size 2 coils are rated for 10 tonnes each, and the Mk2 and Size 1 coils are rated for 2.5 tonnes each. A theoretical Size 0 warp coil would rate at 12.5 tonnes of Displacement Impulse.
+* Warp coils punch above their weight; Size 2 coils are rated for 10 tonnes each, and the Mk2 and Size 1 coils are rated for 2.5 tonnes each. A theoretical Size 0 warp coil would rate at 1.25 tonnes of Displacement Impulse and have a Warp Capacity of 0.75.
 * Warp cores, which lack the warp rings that engines do, cost 25% less than warp engines.
 * Due to their versatility, the purchase price of a non-ring coil is: warp engine cost * 0.15, and the research price is 10x the purchase price. By contrast, the research price of a warp engine or ring-shaped warp coil is 5x the purchase price.
