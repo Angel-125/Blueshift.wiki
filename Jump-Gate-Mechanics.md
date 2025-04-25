@@ -43,7 +43,7 @@ Wormhole anomalies are always active and do not require resources to traverse.
 ## Player-Built Jumpgates
 There are two jumpgates that a player can build: The **Astria Porta** and the **Miniature Jumpgate**
 
-### Astria Porta
+### Astria Porta 
 ![](JumpGate2.png)
 
 The Astria Porta is available when the player unlocks the Jump Technologies node. Unlike the Jumpgate Anomaly, which can only be discovered, the Astria Porta can be built by the player by shipping a single Astria Porta segment and 9 additional Astria Porta Auxilium segments to the build site. The Astria Porta segment is the control segment of the jumpgate and must be deployed first. After that, the Astria Porta Auxilium segments can be added. To do so, ship an Astria Porta Auxilium segment to the build site. Once on site, right-click the Astria Porta segment and tap the "Install ring segment" button. This will cause the Astria Porta Auxilium segment to disappear and be added to the Astria Porta.
