@@ -1,23 +1,31 @@
 ![](WarpTech1.png)
 ![](WarpTech2.png)
-Three components comprise the warp propulsion system: The **gravimetric displacement generator** (a.k.a. gravitic generator), the **warp coil**, and the **warp engine/warp core**. They don’t need to be combined into a single part, letting you mix and match as desired. The only fixed resource is WarpCapacity, which is used by the warp engine to go faster than light, and it's not a resource in the sense of Liquid Fuel and Oxidizer. The resources to produce WarpCapacity can be anything desired; for Blueshift parts though, they involve FusionPellets, ElectricCharge, Graviolium, and GravityWaves.
+Three components comprise the warp propulsion system: The **gravimetric displacement generator** (a.k.a. gravitic generator), the **warp coil**, and the **warp engine/warp core**. They don’t need to be combined into a single part, letting you mix and match as desired. 
+
+The only fixed resource is Warp Capacity, which is used by the warp engine to go faster than light, but it's not a resource in the sense of Liquid Fuel and Oxidizer. The resources to produce Warp Capacity can be anything desired; for Blueshift parts though, they involve Fusion Pellets, Electric Charge, Graviolium, and Gravity Waves.
 
 # Gravimetric Generators
 Part Module: [WBIModuleGeneratorFX](WBIModuleGeneratorFX)
-Gravimetric Generators produce GravityWaves by consuming one or more units of Graviolium per second along with other possible resources. GravityWaves are discharged when the generator is off. For Blueshift parts, 0.00004 units of Graviolium produces 1 unit of GravityWaves. Gravity Waves are typically consumed by Warp Coils, but other parts use them as well. Blueshift gravitic generators not only produce Gravity Waves, they also produce Electro Plasma (consumed by Plasma RCS thrusters) and Electric Charge. Blueshift provides the following Gravimetric Generator parts:
+Gravimetric Generators produce Gravity Waves by consuming one or more units of Graviolium per second along with other possible resources. Gravity Waves are discharged when the generator is off. For Blueshift parts, 0.00004 units of Graviolium produces 1 unit of Gravity Waves. 
 
-| Part | Gravity Waves (out) | Graviolium (in) | Fusion Pellets (in) | Electro Plasma (out) | Electric Charge (out) | Static Charge (out) |
-| --- | --- | --- | --- | --- | --- | --- |
-| Mk2 Gravimetric Displacement Generator | 50 | 0.002 | 0.00005 | 1400 | 6 | 0.002 |
-| S-2 Gravimetric Displacement Generator | 150 | 0.006 | 0.00015 | 2250 | 9 | 0.006 |
-| S-3 Gravimetric Displacement Generator | 250 | 0.01 | 0.000188 | 3750 | 15 | 0.01 |
-| S-3 Warp Sustainer | 250 | 0.01 | 0.000188 | 3750 | 15 | 0.01 |
-| S-3 Heavy Warp Sustainer | 500 | 0.02 | 0.000376 | 7500 | 30 | 0.02 |
-| S-3 Warp Engine | 250 | 0.01 | 0.000188 | 3750 | 15 | 0.01 |
+Gravity Waves are typically consumed by Warp Coils, but other parts use them as well. Blueshift gravitic generators not only produce Gravity Waves, they also produce Electro Plasma (consumed by Plasma RCS thrusters) and Electric Charge. 
+
+Blueshift provides the following Gravimetric Generator parts:
+
+| Part | Mass (t) | Gravity Waves (out) | Graviolium (in) | Fusion Pellets (in) | Electro Plasma (out) | Electric Charge (out) | Static Charge (out) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mk2 Gravimetric Displacement Generator | 2.6 | 50 | 0.002 | 0.00005 | 1400 | 6 | 0.002 |
+| S-2 Gravimetric Displacement Generator | 3.75 | 150 | 0.006 | 0.00015 | 2250 | 9 | 0.006 |
+| S-3 Gravimetric Displacement Generator | 5.25 | 250 | 0.01 | 0.000188 | 3750 | 15 | 0.01 |
+| S-3 Warp Sustainer | 8.75 | 250 | 0.01 | 0.000188 | 3750 | 15 | 0.01 |
+| S-3 Heavy Warp Sustainer | 11.7 | 500 | 0.02 | 0.000376 | 7500 | 30 | 0.02 |
+| S-3 Warp Engine | 14 | 250 | 0.01 | 0.000188 | 3750 | 15 | 0.01 |
 
 # Warp Coils
 Part Module: [WBIWarpCoil](WBIWarpCoil)
-Warp Coils generate the warp field that warp engines and warp cores use to go faster than light. They come in a variety of shapes and sizes. Generally, the larger the warp coil, the more powerful it is. Strictly speaking, warp coils don't need to consume resources but the parts in Blueshift require Gravity Waves in order to function. There are two key parameters that define a warp coil: **Warp Capacity** and **Displacement Impulse**
+Warp Coils generate the warp field that warp engines and warp cores use to go faster than light. They come in a variety of shapes and sizes. Generally, the larger the warp coil, the more powerful it is. Strictly speaking, warp coils don't need to consume resources, but the parts in Blueshift require Gravity Waves in order to function.
+
+There are two key parameters that define a warp coil: **Warp Capacity** and **Displacement Impulse**
 
 Measured in Kochranes, **Warp Capacity** is a unit of measurement that determines how well a warp engine or warp core can propel a ship. The more Kochranes a warp coil provides, the faster a ship will go, but it will cost more Gravity Waves to do so. You can increase Warp Capacity by adding more warp coils to your ship. For instance, a single S-1 Warp Coil would give a ship 1 Kochrane of Warp Capacity, while 10 S-1 Warp Coils would give a ship 10 Kochranes of Warp Capacity.
 
@@ -26,7 +34,7 @@ Measured in metric tons, **Displacement Impulse** represents the amount of mass 
 Blueshift provides the following Warp Coil parts:
 
 | Part | Mass (t) | Displacement Impulse (t) | Warp Capacity | Gravity Waves Required
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | S-1 Warp Coil | 0.4 | 2.5 | 1 | 5 |
 | S-1 Warp Coil (Multi) | 0.8 - 4 | 5 - 25 | 2 - 10 | 10 - 50 |
 | S-2 Warp Coil | 0.8 | 10 | 1 | 20 |
@@ -42,18 +50,22 @@ Blueshift provides the following Warp Coil parts:
 
 # Warp Engines
 Part Module: [WBIWarpEngine](WBIWarpEngine)
-Warp Engines bend space-time to move a ship around. With enough power, they can propel the ship faster than light (light speed is defined as 299,792,458 m/sec). To bend space-time, they need Warp Capacity produced in the ship's warp coils. The exact available Warp Capacity depends upon a number of factors including the total Displacement Impulse, the vessel's mass, whether or not the warp coils are underpowered or overpowered, and so on. Specifically, the formula used is:
+Warp Engines bend space-time to move a ship around. With enough power, they can propel the ship faster than light (light speed is defined as 299,792,458 m/sec). To bend space-time, they need Warp Capacity produced in the ship's warp coils. The exact available Warp Capacity depends upon a number of factors including the total Displacement Impulse, the vessel's mass, whether or not the warp coils are underpowered or overpowered, and so on. 
+
+Specifically, the formula used is:
 
 ```
 Effective Warp Capacity = Total Warp Capacity * Displacement Multiplier * Power Multiplier
 ```
 **Total Warp Capacity:** This is the Warp Capacity provided by all the warp coil parts on the ship.
+
 **Displacement Multiplier:** This is the total amount of Displacement Impulse provided by all the warp coil parts on the ship, divided by the vessel's current mass. If the ship has more Displacement Impulse than the vessel's mass, then Effective Warp Capacity increases. Similarly, if the ship masses more than the total available Displacement Impulse, then Effective Warp Capacity decreases.
+
 **Power Multiplier:** This is the ratio between the total Gravity Waves produced by all the gravimetric displacement generators on the ship, and the total Gravity Waves required by all the ship's warp coils. It is further adjusted by the Supercharger setting on the warp engine/warp core. If the ship produces more Gravity Waves than required, then Effective Warp Capacity increases. Similarly, if the ship produces less Gravity Waves than required, then Effective Warp Capacity decreases.
 
 Once the Effective Warp Capacity has been determined, the warp engine/warp core consults its warp curve to figure out how fast it can go. This curve is specific to each warp engine. Each entry in the warp curve consists of two numbers: the Warp Capacity required, and the multiple of light speed produced. A typical warp curve looks like the following:
-```
 
+```
 warpCurve
 {
 	key = 1 0
@@ -80,14 +92,16 @@ Astute readers may notice that the required Warp Capacity increases in a Fibonac
 Blueshift provides the following warp engines and warp cores:
 
 | Part | Mass (t) | Description |
-| --- | --- |
+| --- | --- | --- |
 | Mk2 "Starflight" Warp Core | 2.6 | One of the first warp engines available, the [Starflight](https://en.wikipedia.org/wiki/Starflight) offers craft built with Mk2 parts the ability to go to warp. |
 | S-2 "Planet's Edge" Warp Core | 4 | A step up from the Starflight, the [Planet's Edge](https://en.wikipedia.org/wiki/Planet%27s_Edge) is a larger warp core for more powerful starships. |
 | S-3 "Trek" Warp Core | 6 | Built for some kind of [star trek](https://en.wikipedia.org/wiki/Star_Trek), this warp core is built for some truly deep space exploration. |
 | S-3 "Star Frontiers" Warp Engine | 14 | Unlike the previous parts, the [Star Frontiers](https://en.wikipedia.org/wiki/Star_Frontiers) warp engine is fully self-contained and requires no other parts to function properly. |
 
 # Designing A Warp Ship
-Blueshift provides a number of parts to choose from when designing a warp ship. The exact combination of parts depends upon what kind of ship you're creating: should it go fast? Should it travel far? Is it a heavy hauler? Warp engines/warp cores require Warp Capacity, which warp coils provide. But warp coils need Gravity Waves, which gravimetric generators provide. Gravimetric generators need Graviolium and Fusion Pellets, which fuel tanks provide. All of these parts have mass, which affects the performance of the ship. In general, the more Warp Capacity you have, the faster the ship will go, and you can provide it by adding more warp coils and/or more gravimetric generators. It can be a vicious cycle to get the right balance of gravimetric generators and warp coils needed for the warp engine/warp core, but each warp engine provides a handy status report in its Part Action Window:
+Blueshift provides a number of parts to choose from when designing a warp ship. The exact combination of parts depends upon what kind of ship you're creating: should it go fast? Should it travel far? Is it a heavy hauler? Warp engines/warp cores require Warp Capacity, which warp coils provide. But warp coils need Gravity Waves, which gravimetric generators provide. Gravimetric generators need Graviolium and Fusion Pellets, which fuel tanks provide. All of these parts have mass, which affects the performance of the ship. In general, the more Warp Capacity you have, the faster the ship will go, and you can provide it by adding more warp coils and/or more gravimetric generators. 
+
+It can be a vicious cycle to get the right balance of gravimetric generators and warp coils needed for the warp engine/warp core, but each warp engine provides a handy status report in its Part Action Window:
 
 ![](WarpEnginePAW.png)
 
