@@ -6,6 +6,7 @@ The only fixed resource is Warp Capacity, which is used by the warp engine to go
 
 # Gravimetric Generators
 Part Module: [WBIModuleGeneratorFX](WBIModuleGeneratorFX)
+
 Gravimetric Generators produce Gravity Waves by consuming one or more units of Graviolium per second along with other possible resources. Gravity Waves are discharged when the generator is off. For Blueshift parts, 0.00004 units of Graviolium produces 1 unit of Gravity Waves. 
 
 Gravity Waves are typically consumed by Warp Coils, but other parts use them as well. Blueshift gravitic generators not only produce Gravity Waves, they also produce Electro Plasma (consumed by Plasma RCS thrusters) and Electric Charge. 
@@ -23,6 +24,7 @@ Blueshift provides the following Gravimetric Generator parts:
 
 # Warp Coils
 Part Module: [WBIWarpCoil](WBIWarpCoil)
+
 Warp Coils generate the warp field that warp engines and warp cores use to go faster than light. They come in a variety of shapes and sizes. Generally, the larger the warp coil, the more powerful it is. Strictly speaking, warp coils don't need to consume resources, but the parts in Blueshift require Gravity Waves in order to function.
 
 There are two key parameters that define a warp coil: **Warp Capacity** and **Displacement Impulse**
@@ -50,6 +52,7 @@ Blueshift provides the following Warp Coil parts:
 
 # Warp Engines
 Part Module: [WBIWarpEngine](WBIWarpEngine)
+
 Warp Engines bend space-time to move a ship around. With enough power, they can propel the ship faster than light (light speed is defined as 299,792,458 m/sec). To bend space-time, they need Warp Capacity produced in the ship's warp coils. The exact available Warp Capacity depends upon a number of factors including the total Displacement Impulse, the vessel's mass, whether or not the warp coils are underpowered or overpowered, and so on. 
 
 Specifically, the formula used is:
