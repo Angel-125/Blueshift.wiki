@@ -13,14 +13,25 @@ Below is a sample config file for the jump gate.
 		// You can add additional networks by adding a semicolon character in between network IDs.
 		networkID = 4.8.15.16.23.42
 
+		// For paired gates, the address of the gate. This should be set using JUMPGATE_ANOMALY.
+		// Default is an empty address.
+//		gateAddress = 
+
+		// For paired gates, the address of the paired gate. This should be set using JUMPGATE_ANOMALY.
+		// Default is an empty address.
+//		pairedGateAddress = 
+
 		// If the gate has a limited jump range, then only those gates that are in the network and within range can be selected.
 		// The exception is a network of two gates; max range is ignored.
 		// Set to -1 (the default) for unlimited jump range.
-		// Units are in light-years (9460700000000000 meters)
+		// Units are in light-years.
 		maxJumpRange = -1
 
-		// Maximum width and height of the vessel that the gate can support.
-		jumpMaxDimensions = 24,24
+		// Maximum mass of the vessel that the gate can transport.
+		jumpMaxMass = -1
+
+		// Range at which players can interact with the gate's PAW. Default is 500 meters.
+//		interactionRange = 500
 
 		// Name of the portal trigger transform. The trigger is a collider set to Is Trigger in Unity.
 		portalTriggerTransform = portalTrigger
@@ -36,6 +47,12 @@ Below is a sample config file for the jump gate.
 			key = 1 1
 		}		
 
+		// Specifies the rendezvous distance. Default is 50 meters away from the gate's vessel transform. Set to -1 (the default) to use the value from Blueshift settings.
+//		rendezvousDistance = -1
+
+		// Flag to automatically activate the jumpgate. It requires two gates in the network.
+		autoActivate = false
+
 		runningEffect = running
 
 		// Name of the waterfall effect controller, if any.
@@ -45,7 +62,7 @@ Below is a sample config file for the jump gate.
 		effectSpoolTime = 0.5
 
 		// In order to jump a vessel, gates can require that the vessel pay a toll of one or more resources.
-		// If the vessel doesn't have sufficient resources then it cannot jump. Simply add one or more Resource nodes.
+		// If the vessel (or the gate, if it pays the toll) doesn't have sufficient resources then it cannot jump. Simply add one or more Resource nodes.
 		// The cost is per metric ton of the vessel.
 		RESOURCE
 		{
