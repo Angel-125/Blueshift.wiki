@@ -15,6 +15,7 @@ Gravity Waves are typically consumed by Warp Coils, but other parts use them as 
 
 Blueshift provides the following Gravimetric Generator parts:
 
+### Table: Gravimetric Generators
 | Part | Mass (t) | Gravity Waves (out) | Graviolium (in) | Fusion Pellets (in) | Electro Plasma (out) | Electric Charge (out) | Static Charge (out) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mk2 Gravimetric Displacement Generator | 2.6 | 50 | 0.002 | 0.00005 | 1400 | 6 | 0.002 |
@@ -31,12 +32,15 @@ Warp Coils generate the warp field that warp engines and warp cores use to go fa
 
 There are two key parameters that define a warp coil: **Warp Capacity** and **Displacement Impulse**
 
+## Warp Capacity
 Measured in Kochranes, **Warp Capacity** is a unit of measurement that determines how well a warp engine or warp core can propel a ship. The more Kochranes a warp coil provides, the faster a ship will go, but it will cost more Gravity Waves to do so. You can increase Warp Capacity by adding more warp coils to your ship. For instance, a single S-1 Warp Coil would give a ship 1 Kochrane of Warp Capacity, while 10 S-1 Warp Coils would give a ship 10 Kochranes of Warp Capacity.
 
+## Displacement Impulse
 Measured in metric tons, **Displacement Impulse** represents the amount of mass that a warp coil can safely move without reducing its Warp Capacity. The more warp coils a ship has, the more mass that it can displace. For instance, a single S-1 Warp Coil displaces 2.5 metric tons, while 10 S-1 Warp Coils displace 12.5 metric tons.
 
 Blueshift provides the following Warp Coil parts:
 
+### Table: Warp Coils
 | Part | Mass (t) | Displacement Impulse (t) | Warp Capacity | Gravity Waves Required
 | --- | --- | --- | --- | --- |
 | S-1 Warp Coil | 0.4 | 2.5 | 1 | 5 |
@@ -70,6 +74,7 @@ Effective Warp Capacity = Total Warp Capacity * Displacement Multiplier * Power 
 
 Once the Effective Warp Capacity has been determined, the warp engine/warp core consults its warp curve to figure out how fast it can go. This curve is specific to each warp engine. Each entry in the warp curve consists of two numbers: the Warp Capacity required, and the multiple of light speed produced. A typical warp curve looks like the following:
 
+### Sample Warp Curve
 ```
 warpCurve
 {
@@ -96,6 +101,7 @@ Astute readers may notice that the required Warp Capacity increases in a Fibonac
 
 Blueshift provides the following warp engines and warp cores:
 
+### Table: Warp Engines
 | Part | Mass (t) | Description |
 | --- | --- | --- |
 | Mk2 "Starflight" Warp Core | 2.6 | One of the first warp engines available, the [Starflight](https://en.wikipedia.org/wiki/Starflight) offers craft built with Mk2 parts the ability to go to warp. |

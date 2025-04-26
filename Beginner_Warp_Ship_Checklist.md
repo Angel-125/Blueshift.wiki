@@ -15,9 +15,9 @@ This guide ensures you have everything needed to break the light barrier safely 
 
 ## 2. Select Warp Systems
 You need three major functions:
-- **Gravimetric Generator** (produces Gravity Waves)
-- **Warp Coil** (creates Warp Capacity and supports ship mass)
-- **Warp Engine** (consumes Warp Capacity to move FTL)
+- **[Gravimetric Generator](Warp-Engine-Mechanics#gravimetric-generators)** (produces Gravity Waves)
+- **[Warp Coil](Warp-Engine-Mechanics#warp-coils)** (creates Warp Capacity and supports ship mass)
+- **[Warp Engine](Warp-Engine-Mechanics#warp-engines)** (consumes Warp Capacity to move FTL)
 
 **Important:**  
 - A part must appear on the correct table to qualify for a role:
