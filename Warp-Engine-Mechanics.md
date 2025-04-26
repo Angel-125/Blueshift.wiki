@@ -6,6 +6,13 @@ Three components comprise the warp propulsion system: The **gravimetric displace
 
 The only fixed resource is Warp Capacity, which is used by the warp engine to go faster than light, but it's not a resource in the sense of Liquid Fuel and Oxidizer. The resources to produce Warp Capacity can be anything desired; for Blueshift parts though, they involve Fusion Pellets, Electric Charge, Graviolium, and Gravity Waves.
 
+> **Important:**  
+> A part must appear on the corresponding table to perform that function.  
+> - Gravimetric Generators Table ➔ for Gravity Wave production.  
+> - Warp Coils Table ➔ for Displacement Impulse and Warp Capacity.  
+> - Warp Engines Table ➔ for faster-than-light (FTL) propulsion.
+
+
 # Graviolium
 Graviolium is a form of exotic matter. Charging up Graviolium with an Electric Charge enables the substance to alter the fabric of space-time in countless ways. One of the most significant uses is FTL travel; by warping space-time, ships can exceed the speed of light without time-dilatation effects. The act of charging up Graviolium with an Electric Charge produces Gravity Waves that are harnessed for various applications. It also produces a Static Charge, which must be safely discharged via a Plasma Vent or [Plasma Contactor](https://en.wikipedia.org/wiki/Plasma_contactor) before static charge buildup causes adverse effects.
  
