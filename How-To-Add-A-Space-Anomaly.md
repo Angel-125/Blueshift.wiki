@@ -20,6 +20,9 @@ SPACE_ANOMALY
 	// Name of the part to spawn
 	partName = wbiTet
 
+	// Type of vessel the anomaly should become when it is claimed by the player. Default is Debris.
+//	vesselType = Station
+
 	// Anomalies are typically named "UNK-" and a sequence of letters and numbers, but you can override the name of the vessel if desired.
 	// This field should be used with unique anomalies (maxInstances = 1).
 	// Omit this field to use the default nomenclature.

@@ -1,6 +1,8 @@
 ![](splashPage.png)
 
 # For Players
+[Infographics And Tips](Infographics)
+
 [Warp Engine Mechanics](Warp-Engine-Mechanics)
 
 [Jump Gate Mechanics](Jump-Gate-Mechanics)
