@@ -94,10 +94,8 @@ You need three major functions:
 - **Excess Gravity Waves** = more stable performance.
 - **Mass adds up quickly!** Plan ahead.
 
-🔵 **Pro Tip**:  
+🔵 **Pro Tip**:  +You can right-click on a Warp Engine in flight — it will tell you if your ship can exceed light speed!
 ![](WarpEnginePAW.png)
-
-+You can right-click on a Warp Engine in flight — it will tell you if your ship can exceed light speed!
 
 ---
 
