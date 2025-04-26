@@ -38,6 +38,9 @@ Blueshift provides the following Gravimetric Generator parts:
 | S-3 Heavy Warp Sustainer | 11.7 | 500 | 0.02 | 0.000376 | 7500 | 30 | 0.02 |
 | S-3 Warp Engine | 14 | 250 | 0.01 | 0.000188 | 3750 | 15 | 0.01 |
 
+> **Tip:**  
+> Before flight, make sure the total Gravity Waves produced by your Gravimetric Generators is greater than or equal to the total Gravity Waves required by all of your active Warp Coils.
+
 # Warp Coils
 Part Module: [WBIWarpCoil](WBIWarpCoil)
 
@@ -68,6 +71,9 @@ Blueshift provides the following Warp Coil parts:
 | S-3 Warp Sustainer | 8.75 | 100 | 7.5 | 150 |
 | S-3 Heavy Warp Sustainer | 11.7 | 100 | 10 | 200 |
 | S-3 Warp Engine | 14 | 100 | 10 | 200 |
+
+> **Note:**  
+> When calculating total ship mass, include the mass of your warp systems (gravimetric generators, warp coils, and warp engines) along with your payload.
 
 # Warp Engines
 Part Module: [WBIWarpEngine](WBIWarpEngine)
@@ -125,11 +131,21 @@ Blueshift provides the following warp engines and warp cores:
 # Designing A Warp Ship
 Blueshift provides a number of parts to choose from when designing a warp ship. The exact combination of parts depends upon what kind of ship you're creating: should it go fast? Should it travel far? Is it a heavy hauler? Warp engines/warp cores require Warp Capacity, which warp coils provide. But warp coils need Gravity Waves, which gravimetric generators provide. Gravimetric generators need Graviolium and Fusion Pellets, which fuel tanks provide. All of these parts have mass, which affects the performance of the ship. In general, the more Warp Capacity you have, the faster the ship will go, and you can provide it by adding more warp coils and/or more gravimetric generators. 
 
-It can be a vicious cycle to get the right balance of gravimetric generators and warp coils needed for the warp engine/warp core, but each warp engine provides a handy status report in its Part Action Window:
+> **Pro Tip:**  
+> Right-click your Warp Engine in flight to check if your ship can exceed light speed!
 
 ![](WarpEnginePAW.png)
 
-Just pay attention to the status report to see if the ship can exceed light speed, and if so, how fast that it can go.
+## 🛸 Before You Fly: Warp Readiness Checklist
+
+- ✅ Confirm total ship mass is less than or equal to your available Displacement Impulse.
+- ✅ Confirm total Warp Capacity is sufficient for your intended warp speed.
+- ✅ Confirm Gravity Waves produced meet or exceed the total Gravity Waves required by your Warp Coils.
+- ✅ Confirm you have a valid Warp Engine (appearing on the Warp Engines table).
+- ✅ Right-click your Warp Engine during flight to verify lightspeed capability.
+
+# For Modders
+The guidelines below will hopefully give modders wishing to create parts for Blueshift some insight on how the Blueshift warp tech parts were designed.
 
 ## Design Rules
 Below are some design rules to consider when making your own Warp Tech parts.
