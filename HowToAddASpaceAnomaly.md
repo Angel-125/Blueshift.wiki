@@ -2,7 +2,7 @@
 
 Blueshift offers a number of different space anomalies that can be discovered by the player, including mysterious tetrahedrons, alien jumpgates, naturally occurring wormholes, and more. Other mods can add space anomalies as well. With Kerbal Flying Saucers installed, for instance, players can find fully functional flying saucers that resemble the crashed saucers found on Kerbin and the Mun.
 
-Space Anomalies appear in game as Space Objects with the "UNK" prefix and they can be tracked like asteroids. When a player spacecraft rendezvouses with a Space Anomaly, then, like an asteroid, ownership transfers to the player and it is no longer subjected to any limited lifespans that its configuration may have.
+Space Anomalies appear in game as Space Objects with the "UNK" prefix and they can be tracked like asteroids. When a player spacecraft rendezvouses with a Space Anomaly, like an asteroid, ownership transfers to the player and it is no longer subjected to any limited lifespans that its configuration may have.
 
 # Adding A Single-Part Space Anomaly
 To add a single-part space anomaly, you need to define a SPACE_ANOMALY config node that specifies the part to spawn, where to spawn it, how often it spawns, and how long it lasts. Blueshift includes the SPACE_ANOMALY config node and PART config node in the same file for the sake of convenience, but it's not necessary to do so.
@@ -24,7 +24,6 @@ SPACE_ANOMALY
 	// This field should be used with unique anomalies (maxInstances = 1).
 	// Omit this field to use the default nomenclature.
 //	vesselName =
-
 
 	// Type of anomaly.
 	// generic: This is the default if this field is omitted.
@@ -102,7 +101,7 @@ SPACE_ANOMALY
 ```
 
 # Adding A Vessel Anomaly
-It's possible to add an entire vessel as a Space Anomaly instead of a single part, but it's a little more involved to accomplish. Vessel Anomalies use the same SPACE_ANOMALY config node as a single-part Space Anomaly, but instead of specifying a partName, you specify a protoVesselFilePath instead. For example:
+It's possible to add an entire vessel as a Space Anomaly instead of a single part, but it takes a bit more work to accomplish. Vessel Anomalies use the same SPACE_ANOMALY config node as a single-part Space Anomaly, but instead of specifying a partName, you specify a protoVesselFilePath instead. For example:
 
 ```
 	// You can specify a file path to a vessel that you wish to spawn instead of a single part.
@@ -128,7 +127,7 @@ To export your vessel, you'll need to go to the Tracking Station.
 ![](spaceAnomaly3.png)
 
 ## 4. Select and export the vessel
-From the Tracking Station, select the vessel that you want to export. **NO NOT PRESS FLY!** Next, tap the Export button in the from the app buttons list.
+From the Tracking Station, select the vessel that you want to export. **DO NOT PRESS FLY!** Next, tap the Export button in the from the app buttons list.
 
 ![](spaceAnomaly4.png)
 
