@@ -137,4 +137,5 @@ Your newly exported vessel will be located in your **saves/<save game name>/Blue
 ![](SaveFolder.png)
 ![](ProbeFile.png)
 
-Done!
+## 6. Set the protoVesselFilePath to the file path of your exported ship
+The final step is to tell the SPACE_ANOMALY config node where to find your exported ship file. After that, just test it in game and you're done!
