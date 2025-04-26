@@ -15,9 +15,9 @@
 ## ✅ Parts Check
 | Function | How to Check |
 |:---|:---|
-| [Gravimetric Generator](Warp-Engine-Mechanics#gravimetric-generators) | Confirm on Gravimetric Generators Table |
-| [Warp Coil](Warp-Engine-Mechanics#warp-coils) | Confirm on Warp Coils Table |
-| [Warp Engine](Warp-Engine-Mechanics#warp-engines) | Confirm on Warp Engines Table |
+| [Gravimetric Generator](Warp-Engine-Mechanics#gravimetric-generators) | Confirm on [Gravimetric Generators Table](Warp-Engine-Mechanics#table-gravimetric-generators) |
+| [Warp Coil](Warp-Engine-Mechanics#warp-coils) | Confirm on [Warp Coils Table](Warp-Engine-Mechanics#table-warp-coils) |
+| [Warp Engine](Warp-Engine-Mechanics#warp-engines) | Confirm on [Warp Engines Table](Warp-Engine-Mechanics#table-warp-engines) |
 
 ---
 
