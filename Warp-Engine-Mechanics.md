@@ -19,6 +19,9 @@ Graviolium is a form of exotic matter. Charging up Graviolium with an Electric C
 ## [Finding Graviolium](FindingGraviolium1.png)
 Graviolium can be obtained by mining asteroids and comets, by extracting it from the ground of a few celestial bodies, and by collecting dust-form Graviolium from dust belts orbiting some planets via the Stardust Graviolium Collector.
 
+> **Tip:** Graviolium can be extracted using stock drills and ISRU units.  
+> No special harvesters are needed — if you have a stock resource mining setup, you're ready to harvest Graviolium!
+
 > 🔵 New to warp flight? [Check out the Beginner’s Warp Ship Checklist](Beginner_Warp_Ship_Checklist) for your first build!
 
 # Gravimetric Generators
