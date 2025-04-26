@@ -6,18 +6,18 @@
 
 ## ✅ Shipbuilding Essentials
 - **Payload Mass** + **Warp Part Mass** = Total Ship Mass
-- **Displacement Impulse ≥ Total Mass** (from Warp Coil)
-- **Warp Capacity (Kochranes)** = Speed Potential (≥ 10 Kochranes for basic FTL)
-- **Gravity Waves Produced ≥ Gravity Waves Required**
+- **[Displacement Impulse](Warp-Engine-Mechanics#displacement-impulse) ≥ Total Mass** (from Warp Coil)
+- **[Warp Capacity (Kochranes)](Warp-Engine-Mechanics#warp-capacity)** = Speed Potential (≥ 10 Kochranes for basic FTL)
+- **[Gravity Waves](Warp-Engine-Mechanics#graviolium) Produced ≥ Gravity Waves Required**
 
 ---
 
 ## ✅ Parts Check
 | Function | How to Check |
 |:---|:---|
-| Gravimetric Generator | Confirm on Gravimetric Generators Table |
-| Warp Coil | Confirm on Warp Coils Table |
-| Warp Engine | Confirm on Warp Engines Table |
+| [Gravimetric Generator](Warp-Engine-Mechanics#gravimetric-generators) | Confirm on Gravimetric Generators Table |
+| [Warp Coil](Warp-Engine-Mechanics#warp-coils) | Confirm on Warp Coils Table |
+| [Warp Engine](Warp-Engine-Mechanics#warp-engines) | Confirm on Warp Engines Table |
 
 ---
 
