@@ -61,7 +61,7 @@ Measured in metric tons, **Displacement Impulse** represents the amount of mass 
 Blueshift provides the following Warp Coil parts:
 
 ### Table: Warp Coils
-| Part | Mass (t) | Displacement Impulse (t) | Warp Capacity | Gravity Waves Required
+| Part | Mass (t) | Displacement Impulse (t) | Warp Capacity (Ko) | Gravity Waves Required
 | --- | --- | --- | --- | --- |
 | S-1 Warp Coil | 0.4 | 2.5 | 1 | 5 |
 | S-1 Warp Coil (Multi) | 0.8 - 4 | 5 - 25 | 2 - 10 | 10 - 50 |
