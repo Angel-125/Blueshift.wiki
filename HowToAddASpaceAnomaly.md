@@ -132,7 +132,7 @@ From the Tracking Station, select the vessel that you want to export. **DO NOT P
 ![](spaceAnomaly4.png)
 
 ## 5. Locate your Save folder
-Your newly exported vessel will be located in your **saves/<save game name>/Blueshift/<your exported vessel's name>** folder. Copy this file to your mod's folder.
+Your newly exported vessel will be located in your **saves//<save game name>/Blueshift/<your exported vessel's name>** folder. Copy this file to your mod's folder.
 
 ![](SaveFolder.png)
 ![](ProbeFile.png)
