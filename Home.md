@@ -8,5 +8,5 @@
 [Jump Gate Mechanics](Jump-Gate-Mechanics)
 
 # For Modders
-[How To Add A Space Anomaly](HowToAddASpaceAnomaly)
+[How To Add A Space Anomaly](How-To-Add-A-Space-Anomaly)
 
