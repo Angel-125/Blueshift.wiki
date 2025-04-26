@@ -15,9 +15,9 @@ This guide ensures you have everything needed to break the light barrier safely 
 
 ## 2. Select Warp Systems
 You need three major functions:
-- **[Gravimetric Generator](Warp-Engine-Mechanics#gravimetric-generators)** (produces Gravity Waves)
-- **[Warp Coil](Warp-Engine-Mechanics#warp-coils)** (creates Warp Capacity and supports ship mass)
-- **[Warp Engine](Warp-Engine-Mechanics#warp-engines)** (consumes Warp Capacity to move FTL)
+- **[Gravimetric Generator](Warp-Engine-Mechanics#table-gravimetric-generators)** (produces Gravity Waves)
+- **[Warp Coil](Warp-Engine-Mechanics#table-warp-coils)** (creates Warp Capacity and supports ship mass)
+- **[Warp Engine](Warp-Engine-Mechanics#table-warp-engines)** (consumes Warp Capacity to move FTL)
 
 **Important:**  
 - A part must appear on the correct table to qualify for a role:
@@ -28,7 +28,7 @@ You need three major functions:
 ---
 
 ## 3. Check Displacement Impulse
-- Find the Displacement Impulse value of your Warp Coil(s).
+- Find the [Displacement Impulse](Warp-Engine-Mechanics#displacement-impulse) value of your Warp Coil(s).
 - Ensure **Displacement Impulse ≥ total ship mass**.
 
 ✅ If not, add additional warp coils until your mass is supported, or accept the reduced performance of the vessel.
@@ -36,7 +36,7 @@ You need three major functions:
 ---
 
 ## 4. Check Warp Capacity (Kochranes)
-- Warp Capacity determines how much faster-than-light (FTL) speed you can achieve.
+- [Warp Capacity](Warp-Engine-Mechanics#warp-capacity) determines how much faster-than-light (FTL) speed you can achieve.
 - Add up Warp Capacity from all coils.
 
 ✅ ≥ 10 Kochranes is enough for basic FTL.
@@ -47,7 +47,7 @@ You need three major functions:
 
 ## 5. Check Gravity Wave Production
 - Add up the Gravity Waves required by all Warp Coils.
-- Ensure your Gravimetric Generator(s) produce enough Gravity Waves.
+- Ensure your [Gravimetric Generator(s)](Warp-Engine-Mechanics#gravimetric-generators) produce enough Gravity Waves.
 
 ✅ Gravity Waves Produced ≥ Gravity Waves Required.
 
