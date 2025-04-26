@@ -96,7 +96,8 @@ You need three major functions:
 
 🔵 **Pro Tip**:  
 ![](WarpEnginePAW.png)
-You can right-click on a Warp Engine in flight — it will tell you if your ship can exceed light speed!
+
++You can right-click on a Warp Engine in flight — it will tell you if your ship can exceed light speed!
 
 ---
 
