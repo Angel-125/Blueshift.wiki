@@ -76,7 +76,7 @@ You need three major functions:
 
 | Item | Part | Function |
 |:---|:---|:---|
-| Payload | (cargo) | 100 tons |
+| Payload | (cargo, other components, etc.) | 100 tons |
 | Gravimetric Generator, Warp Coil, Warp Engine | S-3 Warp Engine | 15 tons |
 | Extra Warp Coil | S-1 Warp Coil | 2.5 tons |
 
