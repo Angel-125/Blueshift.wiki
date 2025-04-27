@@ -3,6 +3,7 @@ Part Module: [WBIJumpGate](WBIJumpGate)
 
 > ⚙️ **Important:**  
 > Jumpgate Anomalies must be enabled in your Game Difficulty Settings!  
+>   
 > You can find this option when starting a new game or adjusting difficulty in an existing save.
 
 Jumpgates offer a mode of FTL travel that revolves around finding and/or building a network of gates to travel through. The concept is simple: approach a gate, select the desired destination, wait for the gate to finish activation, and then move through the portal. In reality, there are nuances. Jumpgates belong to a network, which restricts which destinations you can select. They can have limited range, which further restricts the destination list. And jumpgates can require a resource toll to be paid before they grant access. All of these nuances are optional; a jumpgate could forego a resource toll, have unlimited range, and even belong to any network.
