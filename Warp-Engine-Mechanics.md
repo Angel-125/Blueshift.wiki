@@ -190,6 +190,7 @@ Blueshift provides a number of parts to choose from when designing a warp ship. 
 
 ## Fuel Tanks
 Gravimetric generators are fueled by Graviolium and Fusion Pellets. Without them, a warp ship is going nowhere. Blueshift provides several specialized fuel tanks for storing Graviolium, Fusion Pellets, or a mixture of both.  
+
 Each tank has a maximum capacity based on its size class. The combined amount of Graviolium and Fusion Pellets stored in a tank cannot exceed its total capacity. The table below lists the available fuel tanks that Blueshift provides:
 
 | Fuel Tank Name | Max Storage Capacity (u) |
