@@ -89,11 +89,15 @@ Specifically, the formula used is:
 ```
 Effective Warp Capacity = Total Warp Capacity * Displacement Multiplier * Power Multiplier
 ```
-**Total Warp Capacity:** This is the Warp Capacity provided by all the warp coil parts on the ship.
 
-**Displacement Multiplier:** This is the total amount of Displacement Impulse provided by all the warp coil parts on the ship, divided by the vessel's current mass. If the ship has more Displacement Impulse than the vessel's mass, then Effective Warp Capacity increases. Similarly, if the ship masses more than the total available Displacement Impulse, then Effective Warp Capacity decreases.
+## Total Warp Capacity
+This is the Warp Capacity provided by all the warp coil parts on the ship.
 
-**Power Multiplier:** This is the total Gravity Waves produced by all the gravimetric displacement generators on the ship, divided by the total Gravity Waves required by all the ship's warp coils. It is further adjusted by the Supercharger setting on the warp engine/warp core. If the ship produces more Gravity Waves than required, then Effective Warp Capacity increases. Similarly, if the ship produces less Gravity Waves than required, then Effective Warp Capacity decreases.
+## Displacement Multiplier
+This is the total amount of Displacement Impulse provided by all the warp coil parts on the ship, divided by the vessel's current mass. If the ship has more Displacement Impulse than the vessel's mass, then Effective Warp Capacity increases. Similarly, if the ship masses more than the total available Displacement Impulse, then Effective Warp Capacity decreases.
+
+## Power Multiplier
+This is the total Gravity Waves produced by all the gravimetric displacement generators on the ship, divided by the total Gravity Waves required by all the ship's warp coils. If the ship produces more Gravity Waves than required, then Effective Warp Capacity increases. Similarly, if the ship produces less Gravity Waves than required, then Effective Warp Capacity decreases.
 
 Once the Effective Warp Capacity has been determined, the warp engine/warp core consults its warp curve to figure out how fast it can go. This curve is specific to each warp engine. Each entry in the warp curve consists of two numbers: the Warp Capacity required, and the multiple of light speed produced. A typical warp curve looks like the following:
 
