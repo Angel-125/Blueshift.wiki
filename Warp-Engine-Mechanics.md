@@ -223,7 +223,27 @@ Each tank has a maximum capacity based on its size class. The combined amount of
 > - **S-1**, **S-2**, and **S-3 FTL Propellant Tanks** are available for their respective fuselage sizes, useful when you need both warp propellant and aerodynamic structure.
 
 ## Calculating Range
-TBD
+To understand how far a ship will travel given the size of its fuel tank, we first need to define what a light-year is. In the real-world, a light-year is based on the speed of light and the length of Earth's sidereal year. But a year in KSP isn't the same a real-world year...
+
+### Light-Year Definition in Blueshift
+
+In Blueshift, a **Light-Year** is defined as:
+
+> The distance a ship would travel while moving at the speed of light over the course of **the homeworld's (e.g. Kerbin’s) sidereal year**.
+
+This ties the concept of a light-year directly to Kerbin’s orbital mechanics, ensuring consistency across different star systems, planetary mods, and game scales.
+
+### Calculating a Light-Year in Blueshift
+
+- Kerbin’s sidereal year = 426 days × 6 hours/day × 3600 seconds/hour = 9,201,600 seconds
+- Speed of light = 299,792,458 meters/second
+- Distance traveled in one sidereal year:
+
+> 299,792,458 m/s × 9,201,600 s ≈ 2.759 × 10¹⁵ meters
+
+Thus:
+
+> **1 Light-Year in Blueshift = approximately 2.759 × 10¹⁵ meters.**
 
 ## 🛸 Before You Fly: Warp Readiness Checklist
 
