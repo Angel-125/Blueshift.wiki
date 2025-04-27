@@ -470,13 +470,12 @@ This table shows how long it would take to complete a 706,750-second warp journe
 | 10,000 | 70.675 seconds | 1.18 minutes | ~0.02 hours |
 | 100,000 | 7.0675 seconds | ~0.12 minutes | ~0.002 hours |
 
----
+>  🛸 Notes
+> - At **100,000× Time Warp**, the entire warp trip takes just **7 seconds** of real-world time.
+> - Even at **1,000× Time Warp**, the trip completes in under **12 minutes** real-world time.
+> - Time Warp makes interstellar travel practical without excessive waiting!
 
-## 🛸 Notes
-- At **100,000× Time Warp**, the entire warp trip takes just **7 seconds** of real-world time.
-- Even at **1,000× Time Warp**, the trip completes in under **12 minutes** real-world time.
-- Time Warp makes interstellar travel practical without excessive waiting!
-
+[Top](Warp-Engine-Mechanics)
 ---
 
 
