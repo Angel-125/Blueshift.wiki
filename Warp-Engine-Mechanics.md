@@ -47,6 +47,7 @@ Blueshift provides the following Gravimetric Generator parts:
 > **Tip:**  
 > Before flight, make sure the total Gravity Waves produced by your Gravimetric Generators is greater than or equal to the total Gravity Waves required by all of your active Warp Coils.
 
+[Top](Warp-Engine-Mechanics)
 ---
 
 # Warp Coils
@@ -83,6 +84,7 @@ Blueshift provides the following Warp Coil parts:
 > **Note:**  
 > When calculating total ship mass, include the mass of your warp systems (gravimetric generators, warp coils, and warp engines) along with your payload.
 
+[Top](Warp-Engine-Mechanics)
 ---
 
 # Warp Engines
@@ -142,6 +144,7 @@ Blueshift provides the following warp engines and warp cores:
 | S-3 "Trek" Warp Core | 6 | Built for some kind of [star trek](https://en.wikipedia.org/wiki/Star_Trek), this warp core is built for some truly deep space exploration. |
 | S-3 "Star Frontiers" Warp Engine | 14 | Unlike the previous parts, the [Star Frontiers](https://en.wikipedia.org/wiki/Star_Frontiers) warp engine is fully self-contained and requires no other parts to function properly. |
 
+[Top](Warp-Engine-Mechanics)
 ---
 
 # Traveling During Time Warp
@@ -186,6 +189,7 @@ At Time Warp 10×:
 - 1 second real time = 10 seconds in-game time  
 - Warp ship covers 10× more distance in 1 second, but warp speed (velocity per in-game second) stays constant.
 
+[Top](Warp-Engine-Mechanics)
 ---
 
 # Designing A Warp Ship
@@ -231,6 +235,7 @@ Each tank has a maximum capacity based on its size class. The combined amount of
 > - **Mk3-S3 Adapter Tank** bridges Mk3 to S-3 sizes while carrying fuel.
 > - **S-1**, **S-2**, and **S-3 FTL Propellant Tanks** are available for their respective fuselage sizes, useful when you need both warp propellant and aerodynamic structure.
 
+[Top](Warp-Engine-Mechanics)
 ---
 
 ## Balancing Graviolium and Fusion Pellets for Warp Ships
@@ -339,6 +344,7 @@ G = 40 × 175.61 ≈ 7024.39 units of Graviolium
 - Ensure the total fits within the combined tank storage limit.
 - Your warp ship is now properly balanced for maximum flight range!
 
+[Top](Warp-Engine-Mechanics)
 ---
 
 ## How Far Is a Light-Year?
@@ -364,6 +370,7 @@ Thus:
 
 > **1 Light-Year in Blueshift = approximately 2.759 × 10¹⁵ meters.**
 
+[Top](Warp-Engine-Mechanics)
 ---
 
 ## Calculating Warp Range
@@ -437,6 +444,7 @@ Light-Years = (1.580 × 10¹⁶) ÷ (2.759 × 10¹⁵) ≈ 5.73 light-years
 
 ✅ The ship would travel approximately 5.73 light-years before depleting its resources.
 
+[Top](Warp-Engine-Mechanics)
 ---
 
 ## 🛸 Before You Fly: Warp Readiness Checklist
