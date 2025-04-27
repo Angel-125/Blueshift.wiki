@@ -189,7 +189,8 @@ Blueshift provides a number of parts to choose from when designing a warp ship. 
 ![](WarpEnginePAW.png)
 
 ## Fuel Tanks
-Warp ships can go very fast, but how far they can go depends upon their limited stores of Graviolium and Fusion Pellets. To store these resources, Blueshift offers Graviolium Tanks in various shapes and sizes. Each tank can hold Graviolium, Fusion Pellets, or a combination of the two up to the maximum storage size of the tank. For example, the GR-37 Graviolium Tank stores up to 3600 units (u) of Graviolium, up to 3600 units of Fusion Pellets, or a combination of Graviolium and Fusion Pellets up to the maximum storage capacity of 3600 units. The table below shows the tanks available:
+Blueshift provides several specialized fuel tanks for storing Graviolium, Fusion Pellets, or a mixture of both.  
+Each tank has a maximum capacity based on its size class. The combined amount of Graviolium and Fusion Pellets stored in a tank cannot exceed its total capacity. The table below lists the available fuel tanks that Blueshift provides:
 
 | Fuel Tank Name | Max Storage Capacity (u) |
 | --- | --- |
@@ -205,6 +206,7 @@ Warp ships can go very fast, but how far they can go depends upon their limited 
 | S-2 FTL Propellant Tank | 480 |
 | S-3 FTL Propellant Tank | 800 |
 | GR-50S Spherical Graviolium Tank | 10880 |
+> 🔵 **Note:** You can freely divide the tank’s total volume between Graviolium and Fusion Pellets based on mission needs.
 
 ## Calculating Range
 TBD
