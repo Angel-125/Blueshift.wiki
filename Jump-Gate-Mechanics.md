@@ -31,6 +31,7 @@ Built by an unknown species, jumpgate anomalies are a specialized type of Space 
 
 > ⚙️ **Important:**  
 > If there are only two jumpgates in the network, then the jumpgate will already be activated, and you won't be able to select a destination gate.
+> If there is only one jumpgate in the network, then you wont' be able to activate the gate, and you won't be able to select a destination gate.
 
 Once you've set the destination gate, simply fly through the glowing center to initiate transportation. If the gate requires a toll, then payment must be received before the gate will allow the vessel to be transported. For Blueshift, the jumpgate anomaly charges Graviolium based upon the destination's location:
 
