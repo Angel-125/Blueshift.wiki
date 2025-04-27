@@ -23,6 +23,8 @@ Graviolium can be obtained by mining asteroids and comets, by extracting it from
 
 > 🔵 New to warp flight? [Check out the Beginner’s Warp Ship Checklist](Beginner_Warp_Ship_Checklist) for your first build!
 
+---
+
 # Gravimetric Generators
 Part Module: [WBIModuleGeneratorFX](WBIModuleGeneratorFX)
 
@@ -44,6 +46,8 @@ Blueshift provides the following Gravimetric Generator parts:
 
 > **Tip:**  
 > Before flight, make sure the total Gravity Waves produced by your Gravimetric Generators is greater than or equal to the total Gravity Waves required by all of your active Warp Coils.
+
+---
 
 # Warp Coils
 Part Module: [WBIWarpCoil](WBIWarpCoil)
@@ -78,6 +82,8 @@ Blueshift provides the following Warp Coil parts:
 
 > **Note:**  
 > When calculating total ship mass, include the mass of your warp systems (gravimetric generators, warp coils, and warp engines) along with your payload.
+
+---
 
 # Warp Engines
 Part Module: [WBIWarpEngine](WBIWarpEngine)
@@ -135,6 +141,8 @@ Blueshift provides the following warp engines and warp cores:
 | S-2 "Planet's Edge" Warp Core | 4 | A step up from the Starflight, the [Planet's Edge](https://en.wikipedia.org/wiki/Planet%27s_Edge) is a larger warp core for more powerful starships. |
 | S-3 "Trek" Warp Core | 6 | Built for some kind of [star trek](https://en.wikipedia.org/wiki/Star_Trek), this warp core is built for some truly deep space exploration. |
 | S-3 "Star Frontiers" Warp Engine | 14 | Unlike the previous parts, the [Star Frontiers](https://en.wikipedia.org/wiki/Star_Frontiers) warp engine is fully self-contained and requires no other parts to function properly. |
+
+---
 
 # Traveling During Time Warp
 Traveling During Time Warp allows you to use KSP's accelerated time feature while traveling at warp speed. Blueshift ensures that your warp speed stays consistent, while adjusting resource consumption appropriately.
@@ -223,14 +231,15 @@ Each tank has a maximum capacity based on its size class. The combined amount of
 > - **Mk3-S3 Adapter Tank** bridges Mk3 to S-3 sizes while carrying fuel.
 > - **S-1**, **S-2**, and **S-3 FTL Propellant Tanks** are available for their respective fuselage sizes, useful when you need both warp propellant and aerodynamic structure.
 
+---
+
 ## Balancing Graviolium and Fusion Pellets for Warp Ships
 
 When designing a warp ship, it’s important to balance the amount of **Graviolium** and **Fusion Pellets** so that they are consumed at the same rate and run out at the same time.  
+
 This is especially important for long-range, interstellar travel.
 
 Follow these steps:
-
----
 
 ### Step 1: Calculate Total Consumption Rates
 
@@ -249,7 +258,6 @@ Total consumption rates:
 
 > - Graviolium = 0.002 + 0.001 = 0.003 units/sec  
 > - Fusion Pellets = 0.00005 + 0.00002 = 0.00007 units/sec
-
 ---
 
 ### Step 2: Find the Consumption Ratio
@@ -268,6 +276,7 @@ Example:
 Consumption Ratio = 0.003 ÷ 0.00007 ≈ 42.857
 ```
 The ship consumes approximately 42.857 units of Graviolium for every 1 unit of Fusion Pellets.
+---
 
 ### Step 3: Determine Total Fuel Capacity
 
@@ -280,6 +289,7 @@ Example:
 Two GR-375 Graviolium Tanks:
 2 × 3600 = 7200 units total storage
 ```
+---
 
 ### Step 4: Solve for Fuel Quantities
 
@@ -320,12 +330,16 @@ G = 40 × 175.61 ≈ 7024.39 units of Graviolium
 ```
 
 ✅ These quantities ensure both resources run out at the same time.
+---
+
 
 ### Step 5: Fill the Tanks
 
 - Fill your fuel tanks with the calculated amounts of **Graviolium** and **Fusion Pellets**.
 - Ensure the total fits within the combined tank storage limit.
 - Your warp ship is now properly balanced for maximum flight range!
+
+---
 
 ## How Far Is a Light-Year?
 In the real-world, a light-year is based on the speed of light and the length of Earth's sidereal year. But a year in KSP isn't the same a real-world year...
@@ -350,11 +364,11 @@ Thus:
 
 > **1 Light-Year in Blueshift = approximately 2.759 × 10¹⁵ meters.**
 
+---
+
 ## Calculating Warp Range
 
 Once you have balanced your Graviolium and Fusion Pellets, follow these steps to calculate how far your ship can travel:
-
----
 
 ### Step 1: Calculate Burn Time
 
@@ -366,6 +380,7 @@ Burn Time = (Graviolium Loaded) ÷ (Total Graviolium Consumption Rate)
 
 - Use the **Graviolium amount loaded** into the ship.
 - Use the **total Graviolium consumption rate** (units per second) from all gravimetric generators.
+---
 
 ### Step 2: Calculate Warp Velocity
 
@@ -376,6 +391,7 @@ Warp Velocity = (Warp Capacity in Kochranes) × (Speed of Light)
 ```
 
 - Speed of Light (c) ≈ 299,792,458 m/s unless otherwise specified.
+---
 
 ### Step 3: Calculate Total Distance Traveled
 
@@ -386,6 +402,7 @@ Distance = Warp Velocity × Burn Time
 ```
 
 - Result will be in meters.
+---
 
 ### Step 4: Convert Distance to Light-Years
 
@@ -396,6 +413,7 @@ Light-Years = Distance ÷ Light-Year Distance
 ```
 
 - **Light-Year Distance** = 2.759 × 10¹⁵ meters (based on Kerbin’s sidereal year)
+---
 
 ### Example Summary
 
@@ -409,12 +427,16 @@ Then:
 
 ```
 Burn Time = 7024.39 ÷ 0.002 ≈ 3,512,195 seconds  
+
 Warp Velocity = 15 × 299,792,458 ≈ 4,496,886,870 m/s  
+
 Distance = 4,496,886,870 × 3,512,195 ≈ 1.580 × 10¹⁶ meters  
+
 Light-Years = (1.580 × 10¹⁶) ÷ (2.759 × 10¹⁵) ≈ 5.73 light-years  
 ```
 
 ✅ The ship would travel approximately 5.73 light-years before depleting its resources.
+
 ---
 
 ## 🛸 Before You Fly: Warp Readiness Checklist
@@ -425,6 +447,8 @@ Light-Years = (1.580 × 10¹⁶) ÷ (2.759 × 10¹⁵) ≈ 5.73 light-years
 - ✅ Confirm you have a valid Warp Engine (appearing on the Warp Engines table).
 - ✅ Confirm you have enough fuel in the tank (and the proportions are set so they run out at the same time).
 - ✅ Right-click your Warp Engine during flight to verify lightspeed capability.
+
+---
 
 # For Modders
 The guidelines below will hopefully give modders wishing to create parts for Blueshift some insight on how the Blueshift warp tech parts were designed.
