@@ -136,6 +136,9 @@ Blueshift provides the following warp engines and warp cores:
 | S-3 "Trek" Warp Core | 6 | Built for some kind of [star trek](https://en.wikipedia.org/wiki/Star_Trek), this warp core is built for some truly deep space exploration. |
 | S-3 "Star Frontiers" Warp Engine | 14 | Unlike the previous parts, the [Star Frontiers](https://en.wikipedia.org/wiki/Star_Frontiers) warp engine is fully self-contained and requires no other parts to function properly. |
 
+# Traveling During Time Warp
+Time warp significantly increases resource production and consumption by a factor equal to the time warp factor. The time warp factor can be 1, 2, 3, 4, 5, 10, 50, 100, 1000, 10000, or 100000. When traveling at warp speed when your time warp factor is greater than 1, your ship's course and speed are locked until you reduce your time warp factor back to 1. When you set the time warp factor > 1, your ship doesn't travel any faster than it would when the time warp factor is set to 1. However, because the game's rate of time passes quicker, it will take less real-world time for your ship to reach its destination.
+
 # Designing A Warp Ship
 Blueshift provides a number of parts to choose from when designing a warp ship. The exact combination of parts depends upon what kind of ship you're creating: should it go fast? Should it travel far? Is it a heavy hauler? Warp engines/warp cores require Warp Capacity, which warp coils provide. But warp coils need Gravity Waves, which gravimetric generators provide. Gravimetric generators need Graviolium and Fusion Pellets, which fuel tanks provide. All of these parts have mass, which affects the performance of the ship. In general, the more Warp Capacity you have, the faster the ship will go, and you can provide it by adding more warp coils and/or more gravimetric generators. 
 
