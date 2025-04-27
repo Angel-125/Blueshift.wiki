@@ -222,6 +222,110 @@ Each tank has a maximum capacity based on its size class. The combined amount of
 > - **Mk3-S3 Adapter Tank** bridges Mk3 to S-3 sizes while carrying fuel.
 > - **S-1**, **S-2**, and **S-3 FTL Propellant Tanks** are available for their respective fuselage sizes, useful when you need both warp propellant and aerodynamic structure.
 
+## Balancing Graviolium and Fusion Pellets for Warp Ships
+
+When designing a warp ship, it’s important to balance the amount of **Graviolium** and **Fusion Pellets** so that they are consumed at the same rate and run out at the same time.  
+This is especially important for long-range, interstellar travel.
+
+Follow these steps:
+
+---
+
+### Step 1: Calculate Total Consumption Rates
+
+- For each gravimetric generator on your ship:
+  - Find the **Graviolium consumption rate** (units per second).
+  - Find the **Fusion Pellet consumption rate** (units per second).
+- Sum all Graviolium consumption rates together.
+- Sum all Fusion Pellet consumption rates together.
+
+Example:
+
+> Generator A: 0.002 Graviolium/sec, 0.00005 Fusion Pellets/sec  
+> Generator B: 0.001 Graviolium/sec, 0.00002 Fusion Pellets/sec  
+
+Total consumption rates:
+
+> - Graviolium = 0.002 + 0.001 = 0.003 units/sec  
+> - Fusion Pellets = 0.00005 + 0.00002 = 0.00007 units/sec
+
+---
+
+### Step 2: Find the Consumption Ratio
+
+- Divide the **total Graviolium consumption rate** by the **total Fusion Pellet consumption rate**.
+
+Formula:
+
+```
+Consumption Ratio = (Total Graviolium Rate) ÷ (Total Fusion Pellet Rate)
+```
+
+Example:
+
+```
+Consumption Ratio = 0.003 ÷ 0.00007 ≈ 42.857
+```
+The ship consumes approximately 42.857 units of Graviolium for every 1 unit of Fusion Pellets.
+
+### Step 3: Determine Total Fuel Capacity
+
+- Add together the **maximum storage capacity** (in units) of all selected fuel tanks.
+- This combined capacity must hold both **Graviolium** and **Fusion Pellets**.
+
+Example:
+
+```
+Two GR-375 Graviolium Tanks:
+2 × 3600 = 7200 units total storage
+```
+
+### Step 4: Solve for Fuel Quantities
+
+To split the tank capacity proportionally:
+
+Let:
+
+- **G** = Graviolium units
+- **F** = Fusion Pellet units
+
+You know:
+
+```
+G + F = Total Tank Capacity
+G = (Consumption Ratio) × F
+```
+
+Substituting:
+
+```
+(Consumption Ratio × F) + F = Total Tank Capacity
+F = Total Tank Capacity ÷ (Consumption Ratio + 1)
+G = Consumption Ratio × F
+```
+
+Example:
+
+Given:
+
+- Total Tank Capacity = 7200 units
+- Consumption Ratio = 40
+
+Then:
+
+```
+F = 7200 ÷ (40 + 1) ≈ 175.61 units of Fusion Pellets
+G = 40 × 175.61 ≈ 7024.39 units of Graviolium
+```
+
+✅ These quantities ensure both resources run out at the same time.
+
+### Step 5: Fill the Tanks
+
+- Fill your fuel tanks with the calculated amounts of **Graviolium** and **Fusion Pellets**.
+- Ensure the total fits within the combined tank storage limit.
+- Your warp ship is now properly balanced for maximum flight range!
+
 ## Calculating Range
 To understand how far a ship will travel given the size of its fuel tank, we first need to define what a light-year is. In the real-world, a light-year is based on the speed of light and the length of Earth's sidereal year. But a year in KSP isn't the same a real-world year...
 
