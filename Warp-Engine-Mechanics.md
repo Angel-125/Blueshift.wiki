@@ -137,7 +137,48 @@ Blueshift provides the following warp engines and warp cores:
 | S-3 "Star Frontiers" Warp Engine | 14 | Unlike the previous parts, the [Star Frontiers](https://en.wikipedia.org/wiki/Star_Frontiers) warp engine is fully self-contained and requires no other parts to function properly. |
 
 # Traveling During Time Warp
-Time warp significantly increases resource production and consumption by a factor equal to the time warp factor. The time warp factor can be 1, 2, 3, 4, 5, 10, 50, 100, 1000, 10000, or 100000. When traveling at warp speed when your time warp factor is greater than 1, your ship's course and speed are locked until you reduce your time warp factor back to 1. When you set the time warp factor > 1, your ship doesn't travel any faster than it would when the time warp factor is set to 1. However, because the game's rate of time passes quicker, it will take less real-world time for your ship to reach its destination.
+Traveling During Time Warp allows you to use KSP's accelerated time feature while traveling at warp speed. Blueshift ensures that your warp speed stays consistent, while adjusting resource consumption appropriately.
+
+## Key Points When Using Time Warp at Warp Speed
+
+- ⏳ **Warp Speed Calculation:**  
+  Your ship's warp speed is always calculated as if the Time Warp factor is 1×, regardless of the actual time warp.
+
+- 🎚️ **Throttle Lock:**  
+  When Time Warp >1×, your warp engine's throttle is locked at the value it had when time warp was increased.  
+  To adjust throttle, return to Time Warp 1×.
+
+- 🔥 **Resource Consumption:**  
+  Graviolium and Fusion Pellets (and whatever other resources the generators produce and consume) are consumed at a rate proportional to the Time Warp factor.  
+  (Example: At 5×, consumption is 5× faster.)
+
+- 🛰️ **Real-World Time vs. Game-Time:**  
+  You reach destinations faster in real-world time because more in-game time passes each real-world second.
+
+## Table: Mk2 Gravimetric Displacement Generator Time Warp Consumptions
+Below is an example of how the Mk2 Gravimetric Displacement Generator consumes Graviolium during time warp:
+| Time Warp Factor | Graviolium Consumption Rate (Example) |
+|:---|:---|
+| 1× | 0.002 units/sec |
+| 5× | 0.01 units/sec |
+| 10× | 0.02 units/sec |
+| 100× | 0.2 units/sec |
+
+## Time Warp Effects Visualized
+
+Real-World Time (seconds):
+
+|0s|---|1s|---|2s|---|3s|
+
+At Time Warp 1×:  
+- 1 second real time = 1 second in-game time  
+- Warp ship moves normally.
+
+At Time Warp 10×:  
+- 1 second real time = 10 seconds in-game time  
+- Warp ship covers 10× more distance in 1 second, but warp speed (velocity per in-game second) stays constant.
+
+---
 
 # Designing A Warp Ship
 Blueshift provides a number of parts to choose from when designing a warp ship. The exact combination of parts depends upon what kind of ship you're creating: should it go fast? Should it travel far? Is it a heavy hauler? Warp engines/warp cores require Warp Capacity, which warp coils provide. But warp coils need Gravity Waves, which gravimetric generators provide. Gravimetric generators need Graviolium and Fusion Pellets, which fuel tanks provide. All of these parts have mass, which affects the performance of the ship. In general, the more Warp Capacity you have, the faster the ship will go, and you can provide it by adding more warp coils and/or more gravimetric generators. 
