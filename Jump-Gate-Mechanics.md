@@ -29,7 +29,8 @@ Blueshift offers a number of different space anomalies that can be discovered by
 
 Built by an unknown species, jumpgate anomalies are a specialized type of Space Anomaly that can be discovered. If enabled in the Game Difficulty settings (they're off by default), jumpgate anomalies appear in orbit around the last planet in every star system. For the stock game, the gate appears around Eeloo. Once the player approaches within physics range of a jumpgate anomaly, it is automatically added to the network of jumpgates and becomes an available destination. As noted in the image above, simply right-click the jumpgate to open the Part Action Window, tap the "Select Destination Gate" button, select the desired destination from the dialog, and press the "Set Destination" button.
 
-**NOTE:** If there are only two jumpgates in the network, then the jumpgate will already be activated, and you won't be able to select a destination gate.
+> ⚙️ **Important:**  
+> If there are only two jumpgates in the network, then the jumpgate will already be activated, and you won't be able to select a destination gate.
 
 Once you've set the destination gate, simply fly through the glowing center to initiate transportation. If the gate requires a toll, then payment must be received before the gate will allow the vessel to be transported. For Blueshift, the jumpgate anomaly charges Graviolium based upon the destination's location:
 
