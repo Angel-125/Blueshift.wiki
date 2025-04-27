@@ -426,26 +426,59 @@ Light-Years = Distance ÷ Light-Year Distance
 
 Suppose:
 
-- Graviolium Loaded = 7024.39 units
-- Graviolium Consumption Rate = 0.002 units/sec
-- Warp Capacity = 15 Kochranes
+- Graviolium Loaded = 7067.5 units
+- Graviolium Consumption Rate = 0.01 units/sec
+- Warp Capacity = 15 Kochranes (~2.5c)
 
 Then:
 
 ```
-Burn Time = 7024.39 ÷ 0.002 ≈ 3,512,195 seconds  
+Burn Time = 7067.5 ÷ 0.01 ≈ 706,750 seconds  
 
-Warp Velocity = 15 × 299,792,458 ≈ 4,496,886,870 m/s  
+Warp Velocity = 2.5 × 299,792,458 ≈ 749,481,145 m/s  
 
-Distance = 4,496,886,870 × 3,512,195 ≈ 1.580 × 10¹⁶ meters  
+Distance = 749,481,145 × 706,750 ≈ 529,757,303,191,250 meters  
 
-Light-Years = (1.580 × 10¹⁶) ÷ (2.759 × 10¹⁵) ≈ 5.73 light-years  
+Light-Years = (529,757,303,191,250) ÷ (2.759 × 10¹⁵) ≈ 0.192 light-years  
 ```
 
-✅ The ship would travel approximately 5.73 light-years before depleting its resources.
+✅ The ship would travel approximately 0.192 light-years before depleting its resources.
 
 [Top](Warp-Engine-Mechanics)
 ---
+
+## Calculate Flight Time
+Thankfully this is pretty straightforward if you already know the Burn Time and the Light-Years traveled. In the above example, we know that the ship will travel 0.192 light-years before it runs out of Graviolium and Fusion Pellets. We also know that the burn time is about 706,750 seconds- which is how long it will take to go the 0.192 light-years. Specifically:
+
+```
+Flight Time = Distance (light-years) × Velocity (c)
+Flight Time = 0.192 × 2.5
+Flight Time = 0.0768 years
+Flight Time = 0.0768 × 9,201,600 sec/year (using the length of Kerbin's Sidereal Year)
+Flight Time = 706,764 seconds ≈ 706,750 seconds
+```
+
+### ⏳ Time Warp Impact on Travel Time
+
+When traveling under warp, you can accelerate time using the in-game Time Warp feature.  
+This table shows how long it would take to complete a 706,750-second warp journey (about 8.18 Kerbin days) at various Time Warp factors:
+
+| Time Warp Factor | Real-World Seconds | Real-World Minutes | Real-World Hours |
+|:---|:---|:---|:---|
+| 100 | 7,067.5 seconds | 117.8 minutes | ~1.96 hours |
+| 1,000 | 706.75 seconds | 11.78 minutes | ~0.20 hours |
+| 10,000 | 70.675 seconds | 1.18 minutes | ~0.02 hours |
+| 100,000 | 7.0675 seconds | ~0.12 minutes | ~0.002 hours |
+
+---
+
+## 🛸 Notes
+- At **100,000× Time Warp**, the entire warp trip takes just **7 seconds** of real-world time.
+- Even at **1,000× Time Warp**, the trip completes in under **12 minutes** real-world time.
+- Time Warp makes interstellar travel practical without excessive waiting!
+
+---
+
 
 ## 🛸 Before You Fly: Warp Readiness Checklist
 
