@@ -17,8 +17,6 @@ Jumpgates offer a mode of FTL travel that revolves around finding and/or buildin
 - ✅ Fly through the center of the portal to jump!
 - ✅ (If toll required) Make sure you have enough Graviolium on board.
 
-🔵 **Tip:** You can enable or disable Jumpgate Anomalies in your Game Difficulty Settings.
-
 In Blueshift, jumpgates come in two varieties: **space anomalies** and **player-built.**
 
 ## Space Anomalies
