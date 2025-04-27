@@ -208,6 +208,20 @@ Each tank has a maximum capacity based on its size class. The combined amount of
 | GR-50S Spherical Graviolium Tank | 10880 |
 > 🔵 **Note:** You can freely divide the tank’s total volume between Graviolium and Fusion Pellets based on mission needs.
 
+> 📦 **Fuel Tank Sizing Tip:**  
+> When choosing fuel tanks for your warp ship:
+> 
+> - Use the **Mk2 FTL Propellant Tank** for very small ships (Mk2 size, small warp cores).
+> - Use the **GR-03 Graviolium Tank** or **GR-06 Graviolium Tank** for micro probes or extremely light warp craft.
+> - Use the **GR-12 Graviolium Tank** for small interplanetary ships.
+> - Use the **GR-25 Graviolium Tank** for medium-size vessels (S-2 size craft).
+> - Use the **GR-375 Graviolium Tank** for large interstellar ships (S-3 size ships, S-3 Warp Engines/Cores).
+> - Use the **GR-50S Spherical Graviolium Tank** when you need extremely large Graviolium storage (capital ships or jumpgates).
+> 
+> Additional Options:
+> - **Mk3-S3 Adapter Tank** bridges Mk3 to S-3 sizes while carrying fuel.
+> - **S-1**, **S-2**, and **S-3 FTL Propellant Tanks** are available for their respective fuselage sizes, useful when you need both warp propellant and aerodynamic structure.
+
 ## Calculating Range
 TBD
 
