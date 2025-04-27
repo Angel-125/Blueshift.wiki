@@ -326,8 +326,8 @@ G = 40 × 175.61 ≈ 7024.39 units of Graviolium
 - Ensure the total fits within the combined tank storage limit.
 - Your warp ship is now properly balanced for maximum flight range!
 
-## Calculating Range
-To understand how far a ship will travel given the size of its fuel tank, we first need to define what a light-year is. In the real-world, a light-year is based on the speed of light and the length of Earth's sidereal year. But a year in KSP isn't the same a real-world year...
+## How Far Is a Light-Year?
+In the real-world, a light-year is based on the speed of light and the length of Earth's sidereal year. But a year in KSP isn't the same a real-world year...
 
 ### Light-Year Definition in Blueshift
 
@@ -349,12 +349,80 @@ Thus:
 
 > **1 Light-Year in Blueshift = approximately 2.759 × 10¹⁵ meters.**
 
+## Calculating Warp Range
+
+Once you have balanced your Graviolium and Fusion Pellets, follow these steps to calculate how far your ship can travel:
+
+---
+
+### Step 1: Calculate Burn Time
+
+Burn time (in seconds):
+
+```
+Burn Time = (Graviolium Loaded) ÷ (Total Graviolium Consumption Rate)
+```
+
+- Use the **Graviolium amount loaded** into the ship.
+- Use the **total Graviolium consumption rate** (units per second) from all gravimetric generators.
+
+### Step 2: Calculate Warp Velocity
+
+Warp velocity (in meters/second):
+
+```
+Warp Velocity = (Warp Capacity in Kochranes) × (Speed of Light)
+```
+
+- Speed of Light (c) ≈ 299,792,458 m/s unless otherwise specified.
+
+### Step 3: Calculate Total Distance Traveled
+
+Distance traveled before running out of fuel:
+
+```
+Distance = Warp Velocity × Burn Time
+```
+
+- Result will be in meters.
+
+### Step 4: Convert Distance to Light-Years
+
+Light-Years traveled:
+
+```
+Light-Years = Distance ÷ Light-Year Distance
+```
+
+- **Light-Year Distance** = 2.759 × 10¹⁵ meters (based on Kerbin’s sidereal year)
+
+### Example Summary
+
+Suppose:
+
+- Graviolium Loaded = 7024.39 units
+- Graviolium Consumption Rate = 0.002 units/sec
+- Warp Capacity = 15 Kochranes
+
+Then:
+
+```
+Burn Time = 7024.39 ÷ 0.002 ≈ 3,512,195 seconds  
+Warp Velocity = 15 × 299,792,458 ≈ 4,496,886,870 m/s  
+Distance = 4,496,886,870 × 3,512,195 ≈ 1.580 × 10¹⁶ meters  
+Light-Years = (1.580 × 10¹⁶) ÷ (2.759 × 10¹⁵) ≈ 5.73 light-years  
+```
+
+✅ The ship would travel approximately 5.73 light-years before depleting its resources.
+---
+
 ## 🛸 Before You Fly: Warp Readiness Checklist
 
 - ✅ Confirm total ship mass is less than or equal to your available Displacement Impulse.
 - ✅ Confirm total Warp Capacity is sufficient for your intended warp speed.
 - ✅ Confirm Gravity Waves produced meet or exceed the total Gravity Waves required by your Warp Coils.
 - ✅ Confirm you have a valid Warp Engine (appearing on the Warp Engines table).
+- ✅ Confirm you have enough fuel in the tank (and the proportions are set so they run out at the same time).
 - ✅ Right-click your Warp Engine during flight to verify lightspeed capability.
 
 # For Modders
