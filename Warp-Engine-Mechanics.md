@@ -200,6 +200,12 @@ Blueshift provides a number of parts to choose from when designing a warp ship. 
 
 ![](WarpEnginePAW.png)
 
+> **Pro Tip:**  
+> In the VAB, SPH, and in flight, you can tap the FTL app button to show the Warp Range dialog. It's like a delta-v calculator for Warp Ships.
+> NOTE: The suggested resource loadouts is only available in the VAB/SPH.
+
+![](warpRange.png)
+
 ## Fuel Tanks
 Warp engines need Warp Capacity to propel a ship. Warp Coils produce Warp Capacity, but need Gravity Waves to do so. Gravimetric generators produce Gravity Waves but need Graviolium and Fusion Pellets. Without stores of Graviolium and Fusion Pellets, a warp ship is going nowhere. Blueshift provides several specialized fuel tanks for storing Graviolium, Fusion Pellets, or a mixture of both.  
 
