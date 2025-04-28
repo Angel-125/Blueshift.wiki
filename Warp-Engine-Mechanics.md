@@ -201,7 +201,7 @@ Blueshift provides a number of parts to choose from when designing a warp ship. 
 ![](WarpEnginePAW.png)
 
 > **Pro Tip:**  
-> In the VAB, SPH, and in flight, you can tap the FTL app button to show the Warp Range dialog. It's like a delta-v calculator for Warp Ships.
+> In the VAB, SPH, and in flight, you can tap the FTL app button to show the Warp Range dialog. It's like a delta-v calculator for Warp Ships.  
 > NOTE: The suggested resource loadouts is only available in the VAB/SPH.
 
 ![](warpRange.png)
