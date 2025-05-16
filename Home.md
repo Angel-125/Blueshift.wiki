@@ -13,6 +13,8 @@
 
 [Jump Gate Mechanics](Jump-Gate-Mechanics)
 
+[Jump Engine Mechanics](Jump-Engine-Mechanics)
+
 # For Modders
 [How To Add A Space Anomaly](How-To-Add-A-Space-Anomaly)
 
