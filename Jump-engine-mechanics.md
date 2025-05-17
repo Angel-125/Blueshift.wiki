@@ -14,7 +14,7 @@ Unlike Warp Drives, which allow continuous travel, or Gates, which are fixed, Ju
 Jump Drives operate based on a set of core physical and navigational rules that make jump planning both strategic and cinematic.
 
 - 📡 **Straight-Line Travel ("Jumpline")**  
-  When performing a jump, the vessel travels along a straight line — called the **Jumpline** — up to its maximum jump range. Obstacles WILL block travel, but drift and occlusion effects still apply.
+  When performing a jump, the vessel travels along a straight line — called the **Jumpline** — up to its maximum jump range. Obstacles WILL block travel, and drift effects apply.
 
 - 🎚️ **Adjustable Jump Range**  
   A slider (1–100%) lets the player **adjust jump distance**, allowing for partial-range jumps.  
