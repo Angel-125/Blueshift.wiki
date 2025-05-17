@@ -60,6 +60,7 @@ Mis-jumps can occur when:
 - Jumping to a planet or moon without a beacon
 - Jumping through occlusion or gravitational interference
 - Jumping while damaged or overcharged
+- Performing a blind jump **guarantees a mis-jump**
 
 ---
 
