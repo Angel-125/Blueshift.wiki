@@ -169,7 +169,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 ## 🔧 Differences Between Jump Engines
 
 | Feature                     | ⚙️ S1 Jump Engine                | 🔧 S2/Mk2 Jump Engine                 | 🚀 S3/Mk3 Jump Engine               |
-|----------------------------|----------------------------------|-----------------------------------|------------------------------------|
+|----------------------------|----------------------------------|------------------------------------|------------------------------------|
 | ⚡ Charge Time              | 🐢 Slowest                       | ⏳ Slower                         | ⚡ Fastest                          |
 | 🔋 ElectricCharge Requirement | 🔋 Very Low                  | 🔋🔋 Low                            | 🔋🔋🔋 High                           |
 | 📏 Jump Range              | 📏 Very Short                    | 📏 Short                          | 🌌 Long                             |
