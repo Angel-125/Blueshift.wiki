@@ -168,18 +168,34 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 
 ## 🔧 Differences Between Jump Engines
 
-| Feature                     | 🛠️ S1/Mk2 Jump Engine            | 🚀 S3/Mk3 Jump Engine               |
-|----------------------------|----------------------------------|------------------------------------|
-| ⚡ Charge Time              | ⏳ Slower                        | ⚡ Faster*                          |
-| 🔋 ElectricCharge Requirement | 🔋 Low                        | 🔋🔋 High                           |
-| 📏 Jump Range              | 📏 Short                        | 🌌 Long                             |
-| 🔁 Cooldown Duration       | 🔁 Short                        | 🕒 Long                             |
-| 🧭 Min Jump Distance       | 🚀 Very small                   | ⛔ Cannot jump short distances      |
-| 🪨 Gravity Tolerance       | 🪨 High (works near planets)    | 🚫 Lower (needs high orbit)         |
-| 🎯 Drift Without Beacon    | 🎯 Low                          | 📡 High                             |
-| 💥 Failure Severity        | ⚠️ Manageable                   | 💣 Dangerous                        |
-| 🛰️ Planetary Orbit Jumps  | ✅ Allowed                      | ❌ Not allowed                      |
-> Charge Time is faster than S1/Mk2 Jump Engines even with the higher charge requirements.
+| Feature                     | ⚙️ S1 Jump Engine                | 🔧 S2/Mk2 Jump Engine                 | 🚀 S3/Mk3 Jump Engine               |
+|----------------------------|----------------------------------|-----------------------------------|------------------------------------|
+| ⚡ Charge Time              | 🐢 Slowest                       | ⏳ Slower                         | ⚡ Fastest                          |
+| 🔋 ElectricCharge Requirement | 🔋 Very Low                  | 🔋 Low                            | 🔋🔋 High                           |
+| 📏 Jump Range              | 📏 Very Short                    | 📏 Short                          | 🌌 Long                             |
+| 🔁 Cooldown Duration       | 🔁 Very Short                    | 🔁 Short                          | 🕒 Long                             |
+| 🧭 Min Jump Distance       | 🚀 Extremely short               | 🚀 Very small                     | ⛔ Cannot jump short distances      |
+| 🪨 Gravity Tolerance       | 🪨 High (works near planets)     | 🪨 High                           | 🚫 Lower (needs high orbit)         |
+| 🎯 Drift Without Beacon    | 🎯 Low                           | 🎯 Low                            | 📡 High                             |
+| 💥 Failure Severity        | ⚠️ Minimal                       | ⚠️ Manageable                     | 💣 Dangerous                        |
+| 🛰️ Planetary Orbit Jumps  | ✅ Allowed                       | ✅ Allowed                        | ❌ Not allowed                      |
+
+---
+
+## 📚 Jump Engine Class Lore
+
+- **⚙️ S1 Jump Engine**  
+  The smallest and safest jump drive available. Designed for short tactical hops and probes.  
+  Low power requirements and extremely forgiving — but very limited in range and capacity.  
+
+- **🔧 S2/Mk2 Jump Engine**  
+  A general-purpose system for system-wide navigation. Offers solid performance without excessive risk.  
+  Can be integrated into mid-sized vessels and benefits from Jump Beacon support.
+
+- **🚀 S3/Mk3 Jump Engine**  
+  Heavy-duty interstellar jump core. Offers unmatched range and charge rate,  
+  but suffers in planetary environments and is highly dependent on support infrastructure.  
+  Misuse can lead to catastrophic mis-jumps. Requires high orbit and proper field stabilization.
 
 ---
 
