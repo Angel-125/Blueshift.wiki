@@ -223,6 +223,8 @@ Specialized computer parts (like Quantum Astrogators or Navigational Cores) impr
 - 🔽 Reduces jump drift by a percentage (e.g. 50%)
 - ❌ Optionally allows jumping from occluded positions
 - 🧩 Modular — stack multiple assist modules for additive benefit
+- ✅ Jump Beacons **cancel the drift penalty** if the vessel jumps into range of an active beacon.
+- ✅ Beacons restore **full jump accuracy**, even when targeting moons or planets.
 
 ## 🧩 Jump Recovery Optimizer
 
@@ -234,7 +236,7 @@ Specialized computer parts (like Quantum Astrogators or Navigational Cores) impr
 ### 🎮 Gameplay Effect:
 - ✅ Allows jumps to **moons and planetary surfaces**
 - ⚠️ Introduces **positional drift penalty** or increased misjump chance
-- 🔧 Best used in combination with **Jump Beacons** or **skilled navigators**
+- 🔧 Best used when Jump Beacons aren't available at the target.
 - 🚫 Does not reduce cooldown or eliminate drift on its own
 
 ---
@@ -272,13 +274,6 @@ Display contextual warnings when attempting risky planetary jumps:
 
 - `"Warning: Jump Lock Degraded — Navigational Drift Expected."`
 - `"Caution: Planetary Jump Lock Compromised. Engage Beacons or Risk Misjump."`
-
----
-
-### 🛰️ Beacon Mitigation
-
-- Jump Beacons **cancel the drift penalty** if the vessel jumps into range of an active beacon.
-- Beacons restore **full jump accuracy**, even when targeting moons or planets.
 
 ---
 
