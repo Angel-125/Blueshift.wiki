@@ -181,7 +181,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 | 💥 Failure Severity        | ⚠️ Minimal                       | ⚠️ Manageable                     | 💣 Dangerous                        | 💣💥 Extremely dangerous — may damage ship or glitch jump vector |
 | 🛰️ Planetary Orbit Jumps  | ✅ Allowed                       | ✅ Allowed                        | ❌ Not allowed                      | ❌ Not allowed |
 ---
-> The Protostar Consumes Graviolium inefficiently, requiring over 1.5× the cost of modern S3-class engines.
+> The Protostar Consumes Graviolium inefficiently, requiring over 1.5× the cost of modern S3-class engines.  
 > The Protostar is 5m; in diameter, 15m long, 25t
 ---
 
