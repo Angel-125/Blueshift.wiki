@@ -114,6 +114,30 @@ totalCost = baseCost
 
 ---
 
+### ⚛️ Graviolium Reaction Visual FX
+
+Jump engines culminate in a dramatic **Graviolium discharge event** that visually marks the formation of the wormhole.  
+This is the moment when massive amounts of stored ElectricCharge are funneled into the Graviolium core, triggering the jump.
+
+#### 🔥 Visual & Audio Effects Ideas:
+- **Energy surge**: Electric arcs dance around the drive coil during charge-up
+- **Field collapse**: Sudden implosion or warping distortion just before the jump
+- **Flashpoint**: A sharp visual flash or ripple when the wormhole opens
+- **Discharge wave**: Shockwave, blue plasma arc, or blackhole-like shimmer
+- **Sound FX**: Deep pulse or oscillating hum that builds with charge, then snaps or booms
+
+#### 💡 Optional Variants:
+- Higher-mass vessels = larger discharge effect
+- Failed jump = unstable burst of Graviolium plasma or partial flicker
+- AI-enhanced ships = cleaner, symmetrical vortex formation
+
+#### 📚 Lore Hook:
+> "Graviolium is inert until catalyzed by high-frequency power harmonics.  
+> At the critical moment, the field collapses, and spacetime folds inward,  
+> leaving behind only a brief ripple — and a long silence."
+
+---
+
 ### 🎮 Gameplay Summary – Factors affecting GravityWave cost
 
 | Factor | Effect on Cost |
