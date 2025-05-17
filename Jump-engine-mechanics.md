@@ -203,7 +203,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
   Before quantum field compression was understood, jump engineers tried to brute-force mass into alternate states.  
   Consumes Graviolium inefficiently, requiring over 1.5× the cost of modern S3-class engines.  
   Prone to mis-jumps.  
-  Large (5m diameter, 15m long), massive (25t), and bulky.  
+  Large (5m diameter, 15m long), massive (32t), and bulky.  
 
 ---
 
