@@ -170,6 +170,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 
 | Feature                     | ⚙️ S1 Jump Engine                | 🔧 S2/Mk2 Jump Engine                 | 🚀 S3/Mk3 Jump Engine               |
 |----------------------------|----------------------------------|------------------------------------|------------------------------------|
+| 🧠 Tech Tree Node              | Advanced Jump Tech           | Advanced Jump Tech              | Jump Technologies |
 | ⚡ Charge Time              | 🐢 Slowest                       | ⏳ Slower                         | ⚡ Fastest                          |
 | 🔋 ElectricCharge Requirement | 🔋 Very Low                  | 🔋🔋 Low                            | 🔋🔋🔋 High                           |
 | 📏 Jump Range              | 📏 Very Short                    | 📏 Short                          | 🌌 Long                             |
