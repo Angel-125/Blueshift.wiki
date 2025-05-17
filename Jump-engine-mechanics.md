@@ -187,3 +187,46 @@ The GRAVMAX Negative Gravioli Detector has upgraded functionality:
 * Displays Jump Efficiency %
 * Gives a qualitative readiness state: Excellent, Good, Suboptimal, Poor
 > Uses shared logic from the WBIJumpDriveUtilities class.
+
+# Mitigating the Jump Risks & Restrictions
+Crew, Jump Beacons, and specialized computer systems can help reduce the risks and restrictions placed on jump engines. The Jump Beacon and computer system parts are available in Advanced Jump Tech.
+
+## ⚖️ Combined Gameplay Flow
+
+| Configuration | Jump Performance |
+|---------------|------------------|
+| ❌ No beacon, no computer | High drift, long cooldown, must have clear line of sight |
+| 🧠 Astrogator only | Moderate drift reduction, reduced cooldown, still requires line of sight |
+| 🛰️ Beacon only | Eliminates drift, precise arrival, still limited by charge-up and cooldown |
+| 🛰️ Beacon + 🧠 Computer | High-precision jumps with reduced cooldown — great for high-traffic or mission-critical jumps |
+| 🛰️ Beacon + 🧠 Computer + 👩‍🚀 Trained Crew | **Optimal performance** — no drift, fast recharge, bypass occlusion (if supported), tightest targeting available |
+
+## 🛰️ Jump Beacons – Drift Elimination & Target Stabilization
+
+Jump Beacons serve as **anchor points in space** that completely eliminate jump drift and improve jump precision.  
+They are manually deployed in orbit and must be powered to be effective.
+
+### Effects:
+- ✅ Eliminates jump drift
+- ✅ Enables blind jumps (optional)- the ship performing a blind jump may veer towards the Jump Beacon if within range.
+- 🔋 Requires ElectricCharge and Graviolium to maintain lock
+- ⚓ Must be placed and activated in advance
+
+---
+
+## 🧠 Computer Systems – Jump Drift Reduction via Guidance
+
+Specialized computer parts (like Quantum Astrogators or Navigational Cores) improve jump performance.
+
+### Effects:
+- 🔽 Reduces jump drift by a percentage (e.g. 50%)
+- ⏳ Reduces cooldown between jumps
+- ❌ Optionally allows jumping from occluded positions
+- 🧩 Modular — stack multiple assist modules for additive benefit
+
+### Example Fields:
+```
+[KSPField] public double driftReductionPercent = 0.5;
+[KSPField] public double cooldownModifier = 0.8;
+[KSPField] public bool allowsOccludedJump = true;
+```
