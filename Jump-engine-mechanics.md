@@ -177,7 +177,7 @@ If jump efficiency < 40%, the following risks may occur:
 ## ⏳ 5. Cooldown Mechanic
 * After a successful jump, the engine enters a cooldown period.
 * Cooldown duration scales with the cost:
-* cooldownTime = gravityWaveCost × cooldownMultiplier
+* cooldownTime = gravioliumCost × cooldownMultiplier
 > This prevents immediate repeat jumps and supports strategic retreat timing.
 
 ---
