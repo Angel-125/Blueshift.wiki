@@ -30,7 +30,7 @@ Unlike Warp Drives, which allow continuous travel, or Gates, which are fixed, Ju
 
 ## 📚 Jump Drive in Context
 
-| FTL Method | Cost/ton/ly | Portability | Precision | Setup |
+| FTL Method | Grav Cost/ton/ly | Portability | Precision | Setup |
 |------------|-------------|-------------|-----------|--------|
 | **Warp Drive** | 1750 | ✅ Mobile | ✅ High | ⚙️ Complex |
 | **Jump Drive** | 275 | ✅ Mobile | ⚠️ Variable (drift) | 🔋 Charge-up |
