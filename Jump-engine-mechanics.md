@@ -180,25 +180,30 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 | 🎯 Drift Without Beacon    | 🎯 Low                           | 🎯 Low                            | 📡 High                             | 💫 High — must be stabilized with beacon or Astrogator |
 | 💥 Failure Severity        | ⚠️ Minimal                       | ⚠️ Manageable                     | 💣 Dangerous                        | 💣💥 Extremely dangerous — may damage ship or glitch jump vector |
 | 🛰️ Planetary Orbit Jumps  | ✅ Allowed                       | ✅ Allowed                        | ❌ Not allowed                      | ❌ Not allowed |
----
-> The Protostar Consumes Graviolium inefficiently, requiring over 1.5× the cost of modern S3-class engines.  
-> The Protostar is 5m; in diameter, 15m long, 25t
+
 ---
 
 ## 📚 Jump Engine Class Lore
 
-- **⚙️ S1 Jump Engine**  
+- **⚙️ S1 "Rigel" Jump Engine**  
   The smallest and safest jump drive available. Designed for short tactical hops and probes.  
   Low power requirements and extremely forgiving — but very limited in range and capacity.  
 
-- **🔧 S2/Mk2 Jump Engine**  
+- **🔧 S2/Mk2 "Altair" Jump Engine**  
   A general-purpose system for system-wide navigation. Offers solid performance without excessive risk.  
   Can be integrated into mid-sized vessels and benefits from Jump Beacon support.
 
-- **🚀 S3/Mk3 Jump Engine**  
+- **🚀 S3/Mk3 "Starfield" Jump Engine**  
   Heavy-duty interstellar jump core. Offers unmatched range and charge rate,  
   but suffers in planetary environments and is highly dependent on support infrastructure.  
-  Misuse can lead to catastrophic mis-jumps. Requires high orbit and proper field stabilization.
+  Misuse can lead to catastrophic mis-jumps. Requires high orbit and proper field stabilization.  
+
+- ** 🚧 MW-5 “Protostar” Jump Engine**
+  One of the only early models that worked… barely. It survived just long enough to get real data. Other prototypes? Disintegrated or disappeared.  
+  Before quantum field compression was understood, jump engineers tried to brute-force mass into alternate states.  
+  Consumes Graviolium inefficiently, requiring over 1.5× the cost of modern S3-class engines.  
+  Prone to mis-jumps.  
+  Large (5m diameter, 15m long), massive (25t), and bulky.  
 
 ---
 
