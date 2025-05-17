@@ -49,6 +49,55 @@ Jump Drives operate based on a set of core physical and navigational rules that 
 | ⏳ **Cooldown After Jump** | Prevents immediate re-jump; encourages commitment to destinations |
 | 👨‍🚀 **Crew Skill Matters** | Jump-capable ships benefit from trained navigators or special crew traits |
 
+## 💥 Mis-Jump Mechanics
+
+Under certain risky conditions — such as planetary targeting, occluded jumps, or high jump drift — the Jump Drive system may experience a **mis-jump**. This is a form of controlled failure, adding tension and consequence to aggressive jump usage.
+
+### ⚠️ Trigger Conditions
+Mis-jumps can occur when:
+
+- The vessel performs a jump with a high `jumpRiskMultiplier`
+- Jumping to a planet or moon without a beacon
+- Jumping through occlusion or gravitational interference
+- Jumping while damaged or overcharged
+
+---
+
+### 💣 Possible Mis-Jump Effects
+
+| Type | Description |
+|------|-------------|
+| ❌ **Jump Failure** | The jump aborts at the last moment; ElectricCharge is lost, and cooldown still applies |
+| 📍 **Arrival Offset** | The vessel arrives far from the target — sometimes thousands of kilometers off |
+| ⚡ **System Damage** | The jump engine or nearby parts take heat, damage, or temporary failure |
+| 🧊 **Graviolium Discharge** | A portion of Graviolium is lost due to unstable discharge or containment breach |
+| 🎲 **Randomized Drift** | Overrides standard drift with a large offset in a random direction (even backward) |
+
+---
+
+### 🔊 Warning Messages (Optional UI Feedback)
+
+- `"⚠️ Jump Field Instability Detected — Attempting Correction..."`
+- `"⚠️ Mis-jump Risk Exceeds Safe Threshold!"`
+- `"‼️ Jump Solution Degraded — Emergency Vector Calculated"`
+
+---
+
+### 🛠️ Mitigation Tools
+
+- 🛰️ **Jump Beacons**: Lock vector, eliminate drift and reduce risk
+- 🧠 **Astrogation Computers**: Lower the `jumpRiskMultiplier`
+- 👩‍🚀 **Trained Crew**: May apply a passive bonus to reduce failure probability
+- 🚦 **Abort Window**: If implemented, allow the player to cancel the jump during charge-up
+
+---
+
+### 📚 Lore Hook
+
+> "Phase instability grows with every variable you fail to control.  
+> The deeper the gravity well, the darker the outcome if you miscalculate.  
+> Most ships reappear. Some... don't."
+
 ---
 
 ## 📚 Jump Drive in Context
@@ -240,7 +289,7 @@ Crew, Jump Beacons, specialized computer systems, and more can help reduce the r
 ## 🛰️ Jump Beacons – Drift Elimination & Target Stabilization
 
 Jump Beacons serve as **anchor points in space** that completely eliminate jump drift and improve jump precision.  
-They are manually deployed in orbit and must be powered to be effective.
+They are manually deployed in orbit and must be powered to be effective. The part is 5m in diameter, 20m long, and masses 50t.
 
 ### Effects:
 - ✅ Eliminates jump drift
@@ -252,13 +301,15 @@ They are manually deployed in orbit and must be powered to be effective.
 
 ---
 
-## 🧠 Computer Systems – Jump Drift Reduction via Guidance
+## 🧠 Computer Systems – Jump Risks & Restrictions Reduction via Guidance
 
 Specialized computer parts (like Quantum Astrogators or Navigational Cores) improve jump performance.
 
 ### Effects:
-- 🔽 Reduces jump drift by a percentage (e.g. 50%)
-- ❌ Optionally allows jumping from occluded positions
+- 🧩 Configurable — Select the desired effect from the list of options. 
+- 🔽 Optionally jump drift by a percentage (e.g. 50%)
+- ✅ Optionally improves jump range through superior navigation calculations.
+- ✅ Optionally allows jumping from occluded positions
 - 🧩 Modular — stack multiple assist modules for additive benefit
 - ✅ Jump Beacons **cancel the drift penalty** if the vessel jumps into range of an active beacon.
 - ✅ Beacons restore **full jump accuracy**, even when targeting moons or planets.
