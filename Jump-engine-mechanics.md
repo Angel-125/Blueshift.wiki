@@ -189,17 +189,20 @@ The GRAVMAX Negative Gravioli Detector has upgraded functionality:
 > Uses shared logic from the WBIJumpDriveUtilities class.
 
 # Mitigating the Jump Risks & Restrictions
-Crew, Jump Beacons, and specialized computer systems can help reduce the risks and restrictions placed on jump engines. The Jump Beacon and computer system parts are available in Advanced Jump Tech.
+Crew, Jump Beacons, specialized computer systems, and more can help reduce the risks and restrictions placed on jump engines. The Jump Beacon and computer system parts are available in Advanced Jump Tech.
 
 ## ⚖️ Combined Gameplay Flow
 
 | Configuration | Jump Performance |
 |---------------|------------------|
-| ❌ No beacon, no computer | High drift, long cooldown, must have clear line of sight |
-| 🧠 Astrogator only | Moderate drift reduction, reduced cooldown, still requires line of sight |
-| 🛰️ Beacon only | Eliminates drift, precise arrival, still limited by charge-up and cooldown |
-| 🛰️ Beacon + 🧠 Computer | High-precision jumps with reduced cooldown — great for high-traffic or mission-critical jumps |
-| 🛰️ Beacon + 🧠 Computer + 👩‍🚀 Trained Crew | **Optimal performance** — no drift, fast recharge, bypass occlusion (if supported), tightest targeting available |
+| ❌ No beacon, no computer | High drift, long cooldown, must have clear line of sight, cannot jump to moons/planets |
+| 🧠 Astrogator only | Moderate drift reduction, reduced cooldown, still requires line of sight, planetary targeting not allowed |
+| 🛰️ Beacon only | Eliminates drift, precise arrival, still limited by cooldown and line of sight unless override is installed |
+| 🛰️ Beacon + 🧠 Computer | High-precision jumps, reduced cooldown, supports fleet-scale logistics and efficient long-range ops |
+| 🌍 Targeting Override Array | Allows planetary/moon targeting, but introduces increased jump drift and/or misjump risk |
+| 🛰️ Beacon + 🌍 Override | Precision planetary targeting with **no drift penalty** — beacon eliminates misjump risk |
+| 🛰️ Beacon + 🧠 Computer + 👩‍🚀 Trained Crew | **Optimal performance** — no drift, minimal cooldown, bypass occlusion (if supported), full planetary precision |
+
 
 ## 🛰️ Jump Beacons – Drift Elimination & Target Stabilization
 
