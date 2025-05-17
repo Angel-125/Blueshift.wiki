@@ -220,13 +220,74 @@ Specialized computer parts (like Quantum Astrogators or Navigational Cores) impr
 
 ### Effects:
 - 🔽 Reduces jump drift by a percentage (e.g. 50%)
-- ⏳ Reduces cooldown between jumps
 - ❌ Optionally allows jumping from occluded positions
 - 🧩 Modular — stack multiple assist modules for additive benefit
 
-### Example Fields:
-```
-[KSPField] public double driftReductionPercent = 0.5;
-[KSPField] public double cooldownModifier = 0.8;
-[KSPField] public bool allowsOccludedJump = true;
+## 🧩 Jump Recovery Optimizer
+
+### Effects:
+- ⏳ Reduces cooldown between jumps
+
+## 🌍 Targeting Override Array
+
+### 🎮 Gameplay Effect:
+- ✅ Allows jumps to **moons and planetary surfaces**
+- ⚠️ Introduces **positional drift penalty** or increased misjump chance
+- 🔧 Best used in combination with **Jump Beacons** or **skilled navigators**
+- 🚫 Does not reduce cooldown or eliminate drift on its own
+
+---
+
+### 🧠 Lore:
+> Normally, jump drives avoid planetary gravity wells due to high field instability.  
+> The Targeting Override Array forcefully synchronizes a jump solution to a planetary body — but at the cost of precision.  
+> When used without proper compensation, the results can be catastrophic.  
+> **Skilled pilots** and **field beacons** are strongly recommended.
+
+---
+
+### ⚙️ Suggested Mechanics (Optional for Implementation)
+
+If `allowsOccludedJump = true`, consider applying the following mechanics in your jump engine code:
+
+- 🌀 **Drift Penalty**:  
+  Add a percentage increase to `driftRadius`:
+  ```csharp
+  driftRadius *= 1.5; // 50% greater inaccuracy
+
+### 💣 Jump Risk Multiplier *(if you implement failure logic)*
+
+Increase the chance of:
+
+- ❌ Jump failure  
+- ⚡ Energy backlash  
+- 📍 Arrival offset far outside the intended target zone  
+
+---
+
+### 🔊 Warning Messages
+
+Display contextual warnings when attempting risky planetary jumps:
+
+- `"Warning: Jump Lock Degraded — Navigational Drift Expected."`
+- `"Caution: Planetary Jump Lock Compromised. Engage Beacons or Risk Misjump."`
+
+---
+
+### 🛰️ Beacon Mitigation
+
+- Jump Beacons **cancel the drift penalty** if the vessel jumps into range of an active beacon.
+- Beacons restore **full jump accuracy**, even when targeting moons or planets.
+
+---
+
+## 🔧 Module Configuration:
+```cfg
+MODULE
+{
+  name = WBIJumpAssistModule
+  driftReductionPercent = 0
+  cooldownModifier = 0.75 // Reduces cooldown by 25%
+  allowsOccludedJump = false
+}
 ```
