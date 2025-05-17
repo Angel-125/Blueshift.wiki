@@ -198,7 +198,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
   but suffers in planetary environments and is highly dependent on support infrastructure.  
   Misuse can lead to catastrophic mis-jumps. Requires high orbit and proper field stabilization.  
 
-- ** 🚧 MW-5 “Protostar” Jump Engine**
+- **🚧 MW-5 “Protostar” Jump Engine**
   One of the only early models that worked… barely. It survived just long enough to get real data. Other prototypes? Disintegrated or disappeared.  
   Before quantum field compression was understood, jump engineers tried to brute-force mass into alternate states.  
   Consumes Graviolium inefficiently, requiring over 1.5× the cost of modern S3-class engines.  
