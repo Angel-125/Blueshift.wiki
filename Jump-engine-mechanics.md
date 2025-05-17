@@ -94,6 +94,16 @@ They are **not ideal** for:
 | 🌍 **Cannot jump directly to moons/planets** | Jumps target stellar orbits only — requires post-jump maneuvering |
 | 🔄 **Jump drift (Galactica-style)** | Long-range jumps cause accuracy loss — may miss target by km or AU |
 
+### 📝 Note for Single-Star Systems
+
+In installations where only one star exists (e.g., the stock Kerbolar system), Jump Drives will adapt their behavior to remain useful:
+
+- In-system **stellar orbit jumps** are enabled
+- Jump Beacons can be deployed to create anchor points
+- Planetary orbit jumps **are allowed**, but may introduce drift or risk penalties
+
+This fallback mode ensures Jump Drives remain viable even before interstellar exploration is unlocked.
+
 ---
 
 ## 📖 Lore: *Field Instability and Phase Reversion*
