@@ -171,7 +171,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 | Feature                     | ⚙️ S1 Jump Engine                | 🔧 S2/Mk2 Jump Engine                 | 🚀 S3/Mk3 Jump Engine               |
 |----------------------------|----------------------------------|-----------------------------------|------------------------------------|
 | ⚡ Charge Time              | 🐢 Slowest                       | ⏳ Slower                         | ⚡ Fastest                          |
-| 🔋 ElectricCharge Requirement | 🔋 Very Low                  | 🔋 Low                            | 🔋🔋 High                           |
+| 🔋 ElectricCharge Requirement | 🔋 Very Low                  | 🔋🔋 Low                            | 🔋🔋🔋 High                           |
 | 📏 Jump Range              | 📏 Very Short                    | 📏 Short                          | 🌌 Long                             |
 | 🔁 Cooldown Duration       | 🔁 Very Short                    | 🔁 Short                          | 🕒 Long                             |
 | 🧭 Min Jump Distance       | 🚀 Extremely short               | 🚀 Very small                     | ⛔ Cannot jump short distances      |
