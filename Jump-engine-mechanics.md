@@ -168,19 +168,21 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 
 ## 🔧 Differences Between Jump Engines
 
-| Feature                     | ⚙️ S1 Jump Engine                | 🔧 S2/Mk2 Jump Engine                 | 🚀 S3/Mk3 Jump Engine               |
-|----------------------------|----------------------------------|------------------------------------|------------------------------------|
-| 🧠 Tech Tree Node              | Miniature Jump Tech           | Miniature Jump Tech              | Jump Technologies |
-| ⚡ Charge Time              | 🐢 Slowest                       | ⏳ Slower                         | ⚡ Fastest                          |
-| 🔋 ElectricCharge Requirement | 🔋 Very Low                  | 🔋🔋 Low                            | 🔋🔋🔋 High                           |
-| 📏 Jump Range              | 📏 Very Short                    | 📏 Short                          | 🌌 Long                             |
-| 🔁 Cooldown Duration       | 🔁 Very Short                    | 🔁 Short                          | 🕒 Long                             |
-| 🧭 Min Jump Distance       | 🚀 Extremely short               | 🚀 Very small                     | ⛔ Cannot jump short distances      |
-| 🪨 Gravity Tolerance       | 🪨 High (works near planets)     | 🪨 High                           | 🚫 Lower (needs high orbit)         |
-| 🎯 Drift Without Beacon    | 🎯 Low                           | 🎯 Low                            | 📡 High                             |
-| 💥 Failure Severity        | ⚠️ Minimal                       | ⚠️ Manageable                     | 💣 Dangerous                        |
-| 🛰️ Planetary Orbit Jumps  | ✅ Allowed                       | ✅ Allowed                        | ❌ Not allowed                      |
-
+| Feature                     | ⚙️ S1 "Rigel" Jump Engine | 🔧 S2/Mk2 "Altair" Jump Engine | 🚀 S3/Mk3 "Starfield" Jump Engine | 🚧 MW-5 “Protostar” Jump Engine
+|----------------------------|----------------------------------|------------------------------------|------------------------------------| ------------------------------------|
+| 🧠 Tech Tree Node              | Miniature Jump Tech           | Miniature Jump Tech              | Jump Technologies | Gravity Wave Applications |
+| ⚡ Charge Time              | 🐢 Slowest                       | ⏳ Slower                         | ⚡ Fastest                          | 🐢 Very slow (even with ample power)|
+| 🔋 ElectricCharge Requirement | 🔋 Very Low                  | 🔋🔋 Low                            | 🔋🔋🔋 High                           | ⚠️ Extreme |
+| 📏 Jump Range              | 📏 Very Short                    | 📏 Short                          | 🌌 Long                             | 📏 Short to Medium (inefficient field geometry) |
+| 🔁 Cooldown Duration       | 🔁 Very Short                    | 🔁 Short                          | 🕒 Long                             | 🕒 Longest |
+| 🧭 Min Jump Distance       | 🚀 Extremely short               | 🚀 Very small                     | ⛔ Cannot jump short distances      | ⛔ Cannot jump under 30% range (field instability) |
+| 🪨 Gravity Tolerance       | 🪨 High (works near planets)     | 🪨 High                           | 🚫 Lower (needs high orbit)         | 🪨 Surprisingly High (designed before proper field theory) |
+| 🎯 Drift Without Beacon    | 🎯 Low                           | 🎯 Low                            | 📡 High                             | 💫 High — must be stabilized with beacon or Astrogator |
+| 💥 Failure Severity        | ⚠️ Minimal                       | ⚠️ Manageable                     | 💣 Dangerous                        | 💣💥 Extremely dangerous — may damage ship or glitch jump vector |
+| 🛰️ Planetary Orbit Jumps  | ✅ Allowed                       | ✅ Allowed                        | ❌ Not allowed                      | ❌ Not allowed |
+---
+> The Protostar Consumes Graviolium inefficiently, requiring over 1.5× the cost of modern S3-class engines.
+> The Protostar is 5m; in diameter, 15m long, 25t
 ---
 
 ## 📚 Jump Engine Class Lore
