@@ -211,6 +211,7 @@ They are manually deployed in orbit and must be powered to be effective.
 
 ### Effects:
 - ✅ Eliminates jump drift
+- ✅ Allows jumps to planets & moons
 - ✅ Enables blind jumps (optional)- the ship performing a blind jump may veer towards the Jump Beacon if within range.
 - 🔋 Requires ElectricCharge and Graviolium to maintain lock
 - ⚓ Must be placed and activated in advance
