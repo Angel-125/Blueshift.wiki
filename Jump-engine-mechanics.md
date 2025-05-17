@@ -1,15 +1,38 @@
 # 🚀 Jump Engine Mechanics – Overview (WIP)
 
-# 🌀 Jump Drive – Summary
-
 ## 🔧 Core Concept
 
-Jump Drives generate short-lived wormholes that instantaneously transport a vessel across space.  
+🌀 Jump Drives generate short-lived wormholes that instantaneously transport a vessel across space.  
 They are portable, high-efficiency FTL systems that balance low Graviolium cost with strict operational constraints.
 
 Unlike Warp Drives, which allow continuous travel, or Gates, which are fixed, Jump Drives offer **burst-point FTL** with risks and tradeoffs.
 
 ---
+
+## 🕹️ Gameplay Mechanics
+
+Jump Drives operate based on a set of core physical and navigational rules that make jump planning both strategic and cinematic.
+
+- 📡 **Straight-Line Travel ("Jumpline")**  
+  When performing a jump, the vessel travels along a straight line — called the **Jumpline** — up to its maximum jump range. Obstacles WILL block travel, but drift and occlusion effects still apply.
+
+- 🎚️ **Adjustable Jump Range**  
+  A slider (1–100%) lets the player **adjust jump distance**, allowing for partial-range jumps.  
+  - Lower percentage = lower ElectricCharge and Graviolium cost  
+  - Useful for precision insertions or conserving fuel
+
+- 🛰️ **Jump Beacon Integration**  
+  If a **Jump Beacon** is located within a **20–30° cone** along the Jumpline and is within maximum jump range, the vessel will **lock to and arrive at the beacon’s location**, overriding manual distance input.
+
+- 🧭 **Velocity Conservation**  
+  The ship **conserves its velocity vector** relative to the source star — maintaining momentum and direction — except when jumping to a **Jump Beacon**, where the vessel does an orbital rendezvous with the Jump Beacon like what happens with Jump Gates.
+
+- 🌌 **Gravity Consideration** *(Open Question)*  
+  Should gravitational velocity (e.g., orbital paths) be partially preserved?  
+  This would affect:
+  - Arrival speed near massive bodies
+  - Post-jump orbital shape and correction burns  
+  **This mechanic is under evaluation** and may depend on player feedback or difficulty settings.
 
 ## 🎮 Gameplay Impact
 
