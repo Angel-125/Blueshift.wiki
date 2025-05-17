@@ -47,7 +47,7 @@ Jump Drives operate based on a set of core physical and navigational rules that 
 | 🧭 **Beacons or Astrogators Improve Accuracy** | Precision tools reduce drift and improve jump targeting |
 | 🧲 **Line-of-Sight Required** | Must have clear trajectory to destination — cannot jump from occluded or buried positions |
 | ⏳ **Cooldown After Jump** | Prevents immediate re-jump; encourages commitment to destinations |
-| 👨‍🚀 **Crew Skill Matters** | Jump-capable ships benefit from trained navigators or special crew traits |
+| 👨‍🚀 **Crew Skill Matters** | Jump-capable ships benefit from trained navigators (Scientists) or special crew traits |
 
 ## 💥 Mis-Jump Mechanics
 
