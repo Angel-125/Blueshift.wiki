@@ -170,7 +170,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 
 | Feature                     | ⚙️ S1 "Rigel" Jump Engine | 🔧 S2/Mk2 "Altair" Jump Engine | 🚀 S3/Mk3 "Starfield" Jump Engine | 🚧 MW-5 “Protostar” Jump Engine
 |----------------------------|----------------------------------|------------------------------------|------------------------------------| ------------------------------------|
-| 🧠 Tech Tree Node              | Miniature Jump Tech           | Miniature Jump Tech              | Jump Technologies | Gravity Wave Applications |
+| 🧠 Tech Tree Node              | Miniature Jump Tech           | Miniature Jump Tech              | Advanced Jump Tech | Jump Technologies |
 | ⚡ Charge Time              | 🐢 Slowest                       | ⏳ Slower                         | ⚡ Fastest                          | 🐢 Very slow (even with ample power)|
 | 🔋 ElectricCharge Requirement | 🔋 Very Low                  | 🔋🔋 Low                            | 🔋🔋🔋 High                           | ⚠️ Extreme |
 | 📏 Jump Range              | 📏 Very Short                    | 📏 Short                          | 🌌 Long                             | 📏 Short to Medium (inefficient field geometry) |
