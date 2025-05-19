@@ -168,7 +168,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 
 ## 🔧 Differences Between Jump Engines
 
-| Feature                     | ⚙️ S1 "Rigel" Jump Engine | 🔧 S2/Mk2 "Altair" Jump Engine | 🚀 S3/Mk3 "Starfield" Jump Engine | 🚧 MW-5 “Protostar” Jump Engine
+| Feature                     | ⚙️ S1 "Rigel" Grav Engine | 🔧 S2/Mk2 "Altair" Grav Engine | 🚀 S3/Mk3 "Starfield" Grav Engine | 🚧 MW-5 “Protostar” Jump Engine
 |----------------------------|----------------------------------|------------------------------------|------------------------------------| ------------------------------------|
 | 🧠 Tech Tree Node              | Miniature Jump Tech           | Miniature Jump Tech              | Advanced Jump Tech | Jump Technologies |
 | ⚡ Charge Time              | 🐢 Slowest                       | ⏳ Slower                         | ⚡ Fastest                          | 🐢 Very slow (even with ample power)|
@@ -182,18 +182,22 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 | 🛰️ Planetary Orbit Jumps  | ✅ Allowed                       | ✅ Allowed                        | ❌ Not allowed                      | ❌ Not allowed |
 
 ---
+> The Starfield Grav Engine is first unlocked at Gravity Wave Applications. It has a stripped version of the WBIGraviticEngine from Kerbal Flying Saucers (no Crazy Mode, no integration with Kerbal Actuators).  
+> The Starfield Grav Engine gains its jump module after unlocking Advanced Jump Tech.
+> The Rigel and Altair Grav Engines have both the jump module and the grav engine.  
+---
 
 ## 📚 Jump Engine Class Lore
 
-- **⚙️ S1 "Rigel" Jump Engine**  
+- **⚙️ S1 "Rigel" Grav Engine**  
   The smallest and safest jump drive available. Designed for short tactical hops and probes.  
   Low power requirements and extremely forgiving — but very limited in range and capacity.  
 
-- **🔧 S2/Mk2 "Altair" Jump Engine**  
+- **🔧 S2/Mk2 "Altair" Grav Engine**  
   A general-purpose system for system-wide navigation. Offers solid performance without excessive risk.  
   Can be integrated into mid-sized vessels and benefits from Jump Beacon support.
 
-- **🚀 S3/Mk3 "Starfield" Jump Engine**  
+- **🚀 S3/Mk3 "Starfield" Grav Engine**  
   Heavy-duty interstellar jump core. Offers unmatched range and charge rate,  
   but suffers in planetary environments and is highly dependent on support infrastructure.  
   Misuse can lead to catastrophic mis-jumps. Requires high orbit and proper field stabilization.  
