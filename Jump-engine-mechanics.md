@@ -166,7 +166,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 
 ---
 
-## 🔧 Differences Between Jump Engines
+## 🔧 Jump Engine Models
 
 | Feature                     | ⚙️ S1 "Rigel" Grav Engine | 🔧 S2/Mk2 "Altair" Grav Engine | 🚀 S3/Mk3 "Starfield" Grav Engine | 🚧 MW-5 “Protostar” Jump Engine
 |----------------------------|----------------------------------|------------------------------------|------------------------------------| ------------------------------------|
