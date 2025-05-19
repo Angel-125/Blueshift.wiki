@@ -182,7 +182,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 | 🛰️ Planetary Orbit Jumps  | ✅ Allowed                       | ✅ Allowed                        | ❌ Not allowed                      | ❌ Not allowed |
 
 ---
-> The Starfield Grav Engine is first unlocked at Gravity Wave Applications. It has a stripped version of the WBIGraviticEngine from Kerbal Flying Saucers (no Crazy Mode, no integration with Kerbal Actuators).  
+> The Starfield Grav Engine is first unlocked at Gravity Wave Applications. It has a WBIGravEngine- a stripped version of the WBIGraviticEngine from Kerbal Flying Saucers (no Crazy Mode, no integration with Kerbal Actuators).  
 > The Starfield Grav Engine gains its jump module after unlocking Advanced Jump Tech.
 > The Rigel and Altair Grav Engines have both the jump module and the grav engine.  
 ---
