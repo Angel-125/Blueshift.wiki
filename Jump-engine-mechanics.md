@@ -27,6 +27,12 @@ Jump Drives operate based on a set of core physical and navigational rules that 
 - 🧭 **Velocity Conservation**  
   The ship **conserves its velocity vector** relative to the source star — maintaining momentum and direction — except when jumping to a **Jump Beacon**, where the vessel does an orbital rendezvous with the Jump Beacon like what happens with Jump Gates.
 
+- 📏 **Blind Jumps**  
+  If no celestial body or Jump Beacon is selected, then the ship will make a linear jump up to its maximum jump range.
+  - Velocity is conserved during the jump.
+  - There's an increased chance of a mis-jump when performing a blind jump.
+  - The ship can still be snared by a Jump Beacon if the blind jump would leave the ship within range.
+
 - 🌌 **Gravity Consideration** *(Open Question)*  
   Should gravitational velocity (e.g., orbital paths) be partially preserved?  
   This would affect:
