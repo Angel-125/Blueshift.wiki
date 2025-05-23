@@ -57,7 +57,7 @@ Jump Drives operate based on a set of core physical and navigational rules that 
   - Engines are rated for their **maximum gravity level**.  
     - The gravity at the current location, plus the gravity at the destination, must match the engine's rating.  
     - Ex: The ship is in a heavy gravity well, and is rated for 1g. It jumps where the gravity is at 0.9g, so its destination orbit must have a gravity level of 0.1g.
-    - Put another way, the further away from the current star that the ship jumps away from, the closer to the star the ship can reach.
+    - Put another way, the further away from the current star that the ship jumps away from, the closer to the star the ship can reach.  
   **This mechanic is under evaluation** and may depend on player feedback or difficulty settings.
 
 ## 🎮 Gameplay Impact
