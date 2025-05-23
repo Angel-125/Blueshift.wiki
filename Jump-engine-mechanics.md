@@ -29,6 +29,7 @@ Jump Drives operate based on a set of core physical and navigational rules that 
 > * To enable **Orbital Travel**, simply target a celestial body. To enable **Linear Travel**, don't select a target.  
 > * If linear travel intersects the SOI of a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
 > * If the vessel targets a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
+> * Targeting a Jump Beacon is always allowed.    
 ---  
 
 - 🎚️ **Adjustable Jump Range**  
@@ -37,7 +38,7 @@ Jump Drives operate based on a set of core physical and navigational rules that 
   - Useful for precision insertions or conserving fuel
 
 - 🧲 **Jump Beacon Integration**  
-  If a **Jump Beacon** is located within a **20–30° cone** along the Jumpline and is within maximum jump range, the vessel will **lock to and arrive at the beacon’s location**, overriding manual target and/or distance input.
+  If a **Jump Beacon** is located within a **20–30° cone** along the Jumpline and is within maximum jump range, then the vessel will **lock to and arrive at the beacon’s location**, overriding manual target and/or distance input.
 
 - 🧭 **Velocity Conservation**  
   The ship **conserves its velocity vector** relative to the source star — maintaining momentum and direction — except when jumping to a **Jump Beacon**, where the vessel does an orbital rendezvous with the Jump Beacon like what happens with Jump Gates.
