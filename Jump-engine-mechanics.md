@@ -26,7 +26,7 @@ Jump Drives operate based on a set of core physical and navigational rules that 
   💰 Cost is increased to make a stable orbit compared to Linear Travel.  
 
 ---
-> To enable Orbital Travel, simply target a celestial body. To use Linear Travel, don't select a target.
+> To enable **Orbital Travel**, simply target a celestial body. To enable **Linear Travel**, don't select a target.  
 > If linear travel intersects the SOI of a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
 > If the vessel targets a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
 ---  
