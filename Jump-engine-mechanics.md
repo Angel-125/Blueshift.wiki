@@ -13,15 +13,21 @@ Unlike Warp Drives, which allow continuous travel, or Gates, which are fixed, Ju
 
 Jump Drives operate based on a set of core physical and navigational rules that make jump planning both strategic and cinematic.
 
-- 📡 **Straight-Line Travel ("Jumpline")**  
-  When performing a jump, the vessel travels along a straight line — called the **Jumpline** — up to its maximum jump range. Obstacles WILL block travel, and drift effects apply.
----
-> If straight-line travel intersects the SOI of a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
----  
+- 📡 **Linear Travel ("Jumpline")**  
+  📏 When performing a jump, the vessel travels along a straight line — called the **Jumpline** — up to its maximum jump range.  
+  ❌ Obstacles WILL block travel, and drift effects apply.  
+  🧭 Vessels retain their velocity vector after performing the jump- **except when grabbed by a Jump Beacon.**  
 
-- 🔄 **Orbit Travel**  
-  This is also a straight-line travel, but the vessel ends up in a stable orbit. It requires the player to target a celestial body. Conservation of gravity applies, and the jump won't activate if jumps to planets & moons isn't allowed. Cost is increased to make a stable orbit.
+- 🔄 **Orbital Travel**  
+  📏 This is also linear travel, but the vessel ends up in a stable orbit of the targeted celestial body if it is in range.  
+  ❌ Obstacles WILL block travel, and drift effects apply.  
+  🌌 Conservation of gravity must be observed when performing a jump. This will affect the destination orbit.  
+  🔧 The vessel's velocity vector will be adjusted to achieve the stable orbit.  
+  💰 Cost is increased to make a stable orbit compared to .  
+
 ---
+> To enable Orbital Travel, simply target a celestial body. To use Linear Travel, don't select a target.
+> If linear travel intersects the SOI of a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
 > If the vessel targets a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
 ---  
 
@@ -30,23 +36,27 @@ Jump Drives operate based on a set of core physical and navigational rules that 
   - Lower percentage = lower ElectricCharge and Graviolium cost  
   - Useful for precision insertions or conserving fuel
 
-- 🛰️ **Jump Beacon Integration**  
-  If a **Jump Beacon** is located within a **20–30° cone** along the Jumpline and is within maximum jump range, the vessel will **lock to and arrive at the beacon’s location**, overriding manual distance input.
+- 🧲 **Jump Beacon Integration**  
+  If a **Jump Beacon** is located within a **20–30° cone** along the Jumpline and is within maximum jump range, the vessel will **lock to and arrive at the beacon’s location**, overriding manual target and/or distance input.
 
 - 🧭 **Velocity Conservation**  
   The ship **conserves its velocity vector** relative to the source star — maintaining momentum and direction — except when jumping to a **Jump Beacon**, where the vessel does an orbital rendezvous with the Jump Beacon like what happens with Jump Gates.
 
 - 📏 **Blind Jumps**  
-  If no celestial body or Jump Beacon is selected, then the ship will make a linear jump up to its maximum jump range.
+  If the vessel loses its selected celestial body or Jump Beacon during engine warmup, then the ship will make a random jump, called a **Blind Jump** - up to its maximum jump range.
   - Velocity is conserved during the jump.
   - There's an increased chance of a mis-jump when performing a blind jump.
   - The ship can still be snared by a Jump Beacon if the blind jump would leave the ship within range.
 
 - 🌌 **Gravity Consideration** *(Open Question)*  
-  Should gravitational velocity (e.g., orbital paths) be partially preserved?  
+  For Orbital Travel, should gravity be conserved?  
   This would affect:
   - Arrival speed near massive bodies
   - Post-jump orbital shape and correction burns  
+  - Engines are rated for their **maximum gravity level**.  
+    - The gravity at the current location, plus the gravity at the destination, must match the engine's rating.  
+    - Ex: The ship is in a heavy gravity well, and is rated for 1g. It jumps where the gravity is at 0.9g, so its destination orbit must have a gravity level of 0.1g.
+    - Put another way, the further away from the current star that the ship jumps away from, the closer to the star the ship can reach.
   **This mechanic is under evaluation** and may depend on player feedback or difficulty settings.
 
 ## 🎮 Gameplay Impact
