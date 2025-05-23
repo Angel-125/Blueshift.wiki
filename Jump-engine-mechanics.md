@@ -41,7 +41,7 @@ Jump Drives operate based on a set of core physical and navigational rules that 
   If a **Jump Beacon** is located within a **20–30° cone** along the Jumpline and is within maximum jump range, then the vessel will **lock to and arrive at the beacon’s location**, overriding manual target and/or distance input.
 
 - 🧭 **Velocity Conservation**  
-  The ship **conserves its velocity vector** relative to the source star — maintaining momentum and direction — except when jumping to a **Jump Beacon**, where the vessel does an orbital rendezvous with the Jump Beacon like what happens with Jump Gates.
+  During Linear Travel, a ship **conserves its velocity vector** relative to the source star — maintaining momentum and direction — except when jumping to a **Jump Beacon**, where the vessel does an orbital rendezvous with the Jump Beacon like what happens with Jump Gates.
 
 - 📏 **Blind Jumps**  
   If the vessel loses its selected celestial body or Jump Beacon during engine warmup, then the ship will make a random jump, called a **Blind Jump** - up to its maximum jump range.
