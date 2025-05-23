@@ -50,7 +50,7 @@ Jump Drives operate based on a set of core physical and navigational rules that 
   - The ship can still be snared by a Jump Beacon if the blind jump would leave the ship within range.
 
 - 🌌 **Gravity Consideration** *(Open Question)*  
-  **This mechanic is under evaluation** and may depend on player feedback or difficulty settings.  
+  🚧 **This mechanic is under evaluation** and may depend on player feedback or difficulty settings. 🚧  
   For Orbital Travel, should gravity be conserved?  
   This would affect:
   - Arrival speed near massive bodies
