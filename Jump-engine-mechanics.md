@@ -23,7 +23,7 @@ Jump Drives operate based on a set of core physical and navigational rules that 
   ❌ Obstacles WILL block travel, and drift effects apply.  
   🌌 Conservation of gravity must be observed when performing a jump. This will affect the destination orbit.  
   🔧 The vessel's velocity vector will be adjusted to achieve the stable orbit.  
-  💰 Cost is increased to make a stable orbit compared to .  
+  💰 Cost is increased to make a stable orbit compared to Linear Travel.  
 
 ---
 > To enable Orbital Travel, simply target a celestial body. To use Linear Travel, don't select a target.
