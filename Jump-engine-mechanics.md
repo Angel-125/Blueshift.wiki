@@ -16,11 +16,14 @@ Jump Drives operate based on a set of core physical and navigational rules that 
 - 📡 **Straight-Line Travel ("Jumpline")**  
   When performing a jump, the vessel travels along a straight line — called the **Jumpline** — up to its maximum jump range. Obstacles WILL block travel, and drift effects apply.
 ---
-> If straight-line travel intersects the SOI of a planet or moon, and jumping to planets and moons  isn't allowed, then the jump won't activate.  
+> If straight-line travel intersects the SOI of a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
 ---  
 
 - 🔄 **Orbit Travel**  
   This is also a straight-line travel, but the vessel ends up in a stable orbit. It requires the player to target a celestial body. Conservation of gravity applies, and the jump won't activate if jumps to planets & moons isn't allowed. Cost is increased to make a stable orbit.
+---
+> If the vessel targets a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
+---  
 
 - 🎚️ **Adjustable Jump Range**  
   A slider (1–100%) lets the player **adjust jump distance**, allowing for partial-range jumps.  
