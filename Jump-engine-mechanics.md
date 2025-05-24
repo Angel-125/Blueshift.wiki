@@ -13,12 +13,12 @@ Unlike Warp Drives, which allow continuous travel, or Gates, which are fixed, Ju
 
 Jump Drives operate based on a set of core physical and navigational rules that make jump planning both strategic and cinematic.
 
-- 📡 **Linear Travel ("Jumpline")**  
+- 📡 **Linear Jump ("Jumpline")**  
   📏 When performing a jump, the vessel travels along a straight line — called the **Jumpline** — up to its maximum jump range.  
   ❌ Obstacles WILL block travel, and drift effects apply.  
   🧭 Vessels retain their velocity vector after performing the jump- **except when grabbed by a Jump Beacon.**  
 
-- 🔄 **Orbital Travel**  
+- 🔄 **Orbital Jump**  
   📏 This is also linear travel, but the vessel ends up in a stable orbit of the targeted celestial body if it is in range.  
   ❌ Obstacles WILL block travel, and drift effects apply.  
   🌌 Conservation of gravity must be observed when performing a jump. This will affect the destination orbit.  
@@ -26,7 +26,7 @@ Jump Drives operate based on a set of core physical and navigational rules that 
   💰 Cost is increased to make a stable orbit compared to Linear Travel.  
 
 ---
-> * To enable **Orbital Travel**, simply target a celestial body. To enable **Linear Travel**, don't select a target.  
+> * To enable **Orbital Jump**, simply target a celestial body. To enable **Linear Jump**, don't select a target.  
 > * If linear travel intersects the SOI of a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
 > * If the vessel targets a planet or moon, and jumping to planets and moons isn't allowed, then the jump won't activate.  
 > * Targeting a Jump Beacon is always allowed.    
