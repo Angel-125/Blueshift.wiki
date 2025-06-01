@@ -194,7 +194,7 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 
 ## 🔧 Jump Engine Models
 
-| Feature                     | ⚙️ S1 "Rigel" Grav Engine | 🔧 S2/Mk2 "Altair" Grav Engine | 🚀 S3/Mk3 "Starfield" Grav Engine | 🚧 MW-5 “Protostar” Jump Engine
+| Feature                     | ⚙️ S1 "Rigel" Jump Engine | 🔧 S2/Mk2 "Altair" Jump Engine | 🚀 S3/Mk3 "Starfield" Jump Engine | 🚧 MW-5 “Protostar” Jump Engine
 |----------------------------|----------------------------------|------------------------------------|------------------------------------| ------------------------------------|
 | 🧠 Tech Tree Node              | Miniature Jump Tech           | Miniature Jump Tech              | Jump Technologies | Gravity Wave Applications |
 | ⚡ Charge Time              | 🐢 Slowest                       | ⏳ Slower                         | ⚡ Fastest                          | 🐢 Very slow (even with ample power)|
@@ -211,15 +211,15 @@ This fallback mode ensures Jump Drives remain viable even before interstellar ex
 
 ## 📚 Jump Engine Class Lore
 
-- **⚙️ S1 "Rigel" Grav Engine**  
+- **⚙️ S1 "Rigel" Jump Engine**  
   The smallest and safest jump drive available. Designed for short tactical hops and probes.  
   Low power requirements and extremely forgiving — but very limited in range and capacity.  
 
-- **🔧 S2/Mk2 "Altair" Grav Engine**  
+- **🔧 S2/Mk2 "Altair" Jump Engine**  
   A general-purpose system for system-wide navigation. Offers solid performance without excessive risk.  
   Can be integrated into mid-sized vessels and benefits from Jump Beacon support.
 
-- **🚀 S3/Mk3 "Starfield" Grav Engine**  
+- **🚀 S3/Mk3 "Starfield" Jump Engine**  
   Heavy-duty interstellar jump core. Offers unmatched range and charge rate,  
   but suffers in planetary environments and is highly dependent on support infrastructure.  
   Misuse can lead to catastrophic mis-jumps. Requires high orbit and proper field stabilization.  
