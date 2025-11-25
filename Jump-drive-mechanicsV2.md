@@ -112,11 +112,11 @@ Jump drives aren't a traditional engine like a rocket motor or even a warp drive
 | 🧠 Tech Tree Node              | Miniature Jump Tech           | Gravity Wave Applications              | Jump Technologies              | Jump Technologies |
 | ⚡ Spin Up Time              | 🐢 Slowest                       | ⏳ Slower                         | ⏳ Slow                         | ⚡ Fastest                          |
 | 🔋 ElectricCharge Requirement | 🔋 Very Low                  | 🔋🔋 Low                            | 🔋🔋 Low                            | 🔋🔋🔋 High                           |
-| 📏 Jump Range              | 📏 Very Short                    | 📏 Short                          | 📏 Medium                           🌌 Long                             |
-| 🔁 Cooldown Duration       | 🔁 Very Short                    | 🔁 Long                          | 🔁 Medium                           🕒 Long                             | 🕒 Longest |
-| 🧭 Min Jump Distance       | 🚀 Extremely short               | 🚀 Very small                     | 🚀 small                      ⛔ Cannot jump short distances      |
-| 🪨 Gravity Tolerance       | 🪨 High (edge of Jump Sphere)     | 🪨 High                           | 🪨 Medium                            🚫 Low (near Jump Sphere origin)         |
-| 💥 Failure Severity        | ⚠️ Minimal                       | ⚠️ Manageable                     | ⚠️ Manageable                      💣 Dangerous                        |
+| 📏 Jump Range              | 📏 Very Short                    | 📏 Short                          | 📏 Medium                          | 🌌 Long                             |
+| 🔁 Cooldown Duration       | 🔁 Very Short                    | 🔁 Long                          | 🔁 Medium                          | 🕒 Long                             | 🕒 Longest |
+| 🧭 Min Jump Distance       | 🚀 Extremely short               | 🚀 Very small                     | 🚀 small                     | ⛔ Cannot jump short distances      |
+| 🪨 Gravity Tolerance       | 🪨 High (edge of Jump Sphere)     | 🪨 High                           | 🪨 Medium                           | 🚫 Low (near Jump Sphere origin)         |
+| 💥 Failure Severity        | ⚠️ Minimal                       | ⚠️ Manageable                     | ⚠️ Manageable                     | 💣 Dangerous                        |
 
 ---
 
