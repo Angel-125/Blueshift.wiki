@@ -19,6 +19,7 @@ There are several different types of jumps available that depend on player inter
 - A Jump Point must be surveyed before it can be used; see Zero Force Point below.  
 - Jump range isn't a factor when jumping between in-system Jump Points.  
 - Local gravitational fluctuations can affect the success of the jump.
+- Degraded Jump Point nav data can affect the success of the jump.
 
 ### Interstellar Jumps
 
@@ -75,6 +76,7 @@ Although you can completely automate the survey, having a scientist aboard the s
 Should a survey fail, the player can spend Science Points to try again.  
 
 **Hard Core Mode:** Imagine requiring a HiRes SAR SCANSat sensor that maps the mascons of the two celestial bodies before a ZFP can be properly surveyed.  
+From [ScanController](https://github.com/KSPModStewards/SCANsat/blob/dev/SCANsat/SCANcontroller.cs): if (SCANUtil.GetCoverage((short)SCANtype.ResourceHiRes, b) >= 100). Just use AltimetryHiRes as well as ResourceHiRes, and you've got your mascons mapped.
 
 ### Naming Conventions
 
