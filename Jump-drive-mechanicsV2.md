@@ -54,11 +54,10 @@ Zero Force Points are easily calculated, but they must be surveyed to enable the
 *	Whether gravitational wave turbulence permits a stable Jump Point (there's a chance that a Jump Point would be too unstable to use).  
 *	Gravitational field fluctuations related to the celestial bodies' mass concentrations.  
 *	Graviolium field harmonics required to achieve resonance with the Jump Point and form a wormhole.  
-*	The size of the Jump Point.  
-
-A surveyed Jump Point knows
-* Jump radius, representing the spherical space where a vessel may initiate a jump.
-* Gravitational flux tolerance (affects success of the jump; mass concentrations cause slight gravitational fluxuations)
+*	The jump radius, representing the spherical space where a vessel may initiate a jump.
+* Gravitational flux tolerance (affects success of the jump; mass concentrations cause slight gravitational fluxuations).
+* Predictable patterns that let the nav computer figure out where the Jump Point is at any given time (orbits of the celestial bodies change the Jump Point's position constantly).
+* Nav data degredation rate.  
 
 ### Detection
 
@@ -73,7 +72,9 @@ When you complete the survey, the ZFP officially becomes a Jump Point and is add
 
 Although you can completely automate the survey, having a scientist aboard the survey ship will increase the survey speed and improve the chances of success.
 
-Should a survey fail, the player can spend Science Points to try again.
+Should a survey fail, the player can spend Science Points to try again.  
+
+**Hard Core Mode:** Imagine requiring a HiRes SAR SCANSat sensor that maps the mascons of the two celestial bodies before a ZFP can be properly surveyed.  
 
 ### Naming Conventions
 
@@ -87,9 +88,17 @@ The Jump Point name is derived from symbols that define the type of Jump Point a
 
 In the map view, players will see a custom icon representing an unsurveyed ZFP as well as a custom icon and transparent sphere representing a surveyed Jump Point.
 
+### Degredation
+
+Due to changes in orbital positions, rotations, local spacetime metrics, and so on, surveyed Jump Points degrade over time and must be re-surveyed to update navigation computers. The accuracy of the surveyed data is an additional factor in the success of a jump. In Hard Core mode, you won't need to re-survey the celestial bodies, but you will need to re-survey the ZFP.  
+
+**Contract Configurator Idea:** Contracts are offered that ask you to re-survey Jump Points to update the navigation database.
+
 ### Transient Zero Force Points
 
-Star-planet and planet-moon Zero Force Points are easily calculated, predictable and stable, but as mentioned, there can be hundreds of potential Jump Points within a star system. While star-planet and planet-moon ZFPs are the most practical, jump drives can in fact calculate the nearest ZFP between any two celestial bodies, which can then be surveyed as a potential Jump Point. However, these Transient Jump Points have a limited lifetime. The unsurveyed Transient ZFP will become invalid as celestial bodies continue about their orbit, and once surveyed, the Transient Jump Point is only valid for a single use.
+Star-planet and planet-moon Zero Force Points are easily calculated, predictable and stable, but as mentioned, there can be hundreds of potential Jump Points within a star system. While star-planet and planet-moon ZFPs are the most practical, jump drives can in fact calculate the nearest ZFP between any two celestial bodies, which can then be surveyed as a potential Jump Point. However, these Transient Jump Points have a limited lifetime. The unsurveyed Transient ZFP will become invalid as celestial bodies continue about their orbit, and once surveyed, the Transient Jump Point is only valid for a single use.  
+
+Technically, all Zero Force Points are transient in nature due to celestial bodies being in constant motion...
 
 ---
 
